@@ -1,0 +1,83 @@
+[
+  {
+    "id": "global-skills",
+    "path": "C:\\Users\\Lenovo\\.gemini\\config\\skills",
+    "kind": "global",
+    "vault_rel": "vault\\global\\skills",
+    "enabled": true
+  },
+  {
+    "id": "global-plugins",
+    "path": "C:\\Users\\Lenovo\\.gemini\\config\\plugins",
+    "kind": "plugin",
+    "vault_rel": "vault\\global\\plugins",
+    "enabled": true
+  },
+  {
+    "id": "legacy-skills",
+    "path": "C:\\Users\\Lenovo\\.gemini\\antigravity\\skills",
+    "kind": "legacy",
+    "vault_rel": "vault\\legacy\\skills",
+    "enabled": false,
+    "note": "Junction to C:\\Users\\Lenovo\\.gemini\\config\\skills (already mirrored by global-skills)"
+  },
+  {
+    "id": "agents-home",
+    "path": "C:\\Users\\Lenovo\\.agents\\skills",
+    "kind": "global",
+    "vault_rel": "vault\\agents-home\\skills",
+    "enabled": true
+  },
+  {
+    "id": "digital-supremacy",
+    "path": "C:\\Users\\Lenovo\\Documents\\Digital Supremacy\\skills",
+    "kind": "workspace",
+    "vault_rel": "vault\\workspace-digital-supremacy\\skills",
+    "enabled": true
+  },
+  {
+    "id": "digital-supremacy-agents",
+    "path": "C:\\Users\\Lenovo\\Documents\\Digital Supremacy\\.agents\\skills",
+    "kind": "workspace",
+    "vault_rel": "vault\\workspace-digital-supremacy-agents\\skills",
+    "enabled": true
+  },
+  {
+    "id": "digital-supremacy-agent",
+    "path": "C:\\Users\\Lenovo\\Documents\\Digital Supremacy\\.agent\\skills",
+    "kind": "workspace",
+    "vault_rel": "vault\\workspace-digital-supremacy-agent\\skills",
+    "enabled": true
+  },
+  {
+    "id": "global-rules-gemini-md",
+    "path": "C:\\Users\\Lenovo\\.gemini\\GEMINI.md",
+    "kind": "rules",
+    "vault_rel": "vault\\rules\\GEMINI.md",
+    "enabled": true
+  },
+  {
+    "id": "opt-ppt",
+    "path": "C:\\Users\\Lenovo\\Documents\\PPT\\.agents\\skills",
+    "kind": "workspace",
+    "vault_rel": "vault\\workspace-ppt\\skills",
+    "enabled": false,
+    "note": "OPTIONAL: discovered workspace skill root (disabled by default)"
+  },
+  {
+    "id": "opt-twe-lp",
+    "path": "C:\\Users\\Lenovo\\Documents\\TWE-LP\\.agents\\skills",
+    "kind": "workspace",
+    "vault_rel": "vault\\workspace-twe-lp\\skills",
+    "enabled": false,
+    "note": "OPTIONAL: discovered workspace skill root (disabled by default)"
+  },
+  {
+    "id": "opt-whatsapp",
+    "path": "C:\\Users\\Lenovo\\Documents\\whatsapp\\.agents\\skills",
+    "kind": "workspace",
+    "vault_rel": "vault\\workspace-whatsapp\\skills",
+    "enabled": false,
+    "note": "OPTIONAL: discovered workspace skill root (disabled by default)"
+  }
+]

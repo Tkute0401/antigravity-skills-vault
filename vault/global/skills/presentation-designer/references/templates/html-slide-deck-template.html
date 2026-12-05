@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Masterclass Presentation: Visual Engine</title>
+  <!-- Google Fonts: Modern Tech Pairing -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* ==========================================================================
+       DESIGN SYSTEM TOKENS (THEME: OBSIDIAN DARK)
+       ========================================================================== */
+    :root {
+      --bg-primary: #0A0E17;
+      --bg-surface: #141B2D;
+      --bg-surface-elevated: #1B243B;
+      --border-subtle: #24304A;
+      --border-accent: rgba(99, 102, 241, 0.4);
+      --text-primary: #F8FAFC;
+      --text-muted: #94A3B8;
+      --accent-primary: #6366F1;   /* Electric Indigo */
+      --accent-glow: rgba(99, 102, 241, 0.25);
+      --accent-success: #10B981;   /* Emerald */
+      --accent-warning: #F59E0B;   /* Amber */
+      --accent-danger: #EF4444;    /* Crimson */
+      --font-main: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+    }
+
+    /* Reset & Viewport Lock */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #030712;
+      color: var(--text-primary);
+      font-family: var(--font-main);
+      overflow: hidden;
+      height: 100vh;
+      width: 100vw;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      user-select: none;
+    }
+
+    /* Presentation 16:9 Viewport Stage */
+    #presentation-stage {
+      position: relative;
+      width: 100vw;
+      height: 56.25vw; /* 16:9 ratio */
+      max-height: 100vh;
+      max-width: 177.78vh; /* 16:9 ratio */
+      background: var(--bg-primary);
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.7);
+      overflow: hidden;
+    }
+
+    /* Slide Base Container */
+    .slide {
+      position: absolute;
+      inset: 0;
+      padding: 5% 7%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      opacity: 0;
+      pointer-events: none;
+      transform: scale(0.98);
+      transition: opacity 0.35s cubic-bezier(0.16, 1, 0.3, 1), transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .slide.active {
+      opacity: 1;
+      pointer-events: auto;
+      transform: scale(1);
+    }
+
+    /* Typography Components */
+    .pill-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.35rem 0.85rem;
+      border-radius: 9999px;
+      font-size: 0.8125rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      background: rgba(99, 102, 241, 0.12);
+      color: #818CF8;
+      border: 1px solid var(--border-accent);
+      width: fit-content;
+      margin-bottom: 0.75rem;
+    }
+
+    .pill-tag.warning {
+      background: rgba(245, 158, 11, 0.12);
+      color: #FBBF24;
+      border-color: rgba(245, 158, 11, 0.3);
+    }
+
+    .pill-tag.success {
+      background: rgba(16, 185, 129, 0.12);
+      color: #34D399;
+      border-color: rgba(16, 185, 129, 0.3);
+    }
+
+    .slide-title {
+      font-size: clamp(2rem, 3.2vw, 3.25rem);
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+    }
+
+    .slide-subtitle {
+      font-size: clamp(1rem, 1.4vw, 1.35rem);
+      color: var(--text-muted);
+      font-weight: 500;
+      margin-top: 0.5rem;
+      line-height: 1.4;
+      max-width: 65ch;
+    }
+
+    /* Layout Component: Bento 3-Grid */
+    .bento-grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+      margin: auto 0;
+    }
+
+    .bento-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: 2rem 1.75rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 240px;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .bento-card:hover {
+      border-color: var(--accent-primary);
+      transform: translateY(-2px);
+    }
+
+    .card-number {
+      font-family: var(--font-mono);
+      font-size: 0.875rem;
+      font-weight: 700;
+      color: var(--accent-primary);
+    }
+
+    .card-heading {
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin: 0.5rem 0;
+    }
+
+    .card-body {
+      font-size: 1rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    /* Layout Component: 2-Vehicle Contrast */
+    .contrast-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+      margin: auto 0;
+    }
+
+    .contrast-card {
+      border-radius: 16px;
+      padding: 2rem 2.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .contrast-card.old-way {
+      background: rgba(239, 68, 68, 0.05);
+      border: 1px solid rgba(239, 68, 68, 0.25);
+    }
+
+    .contrast-card.new-way {
+      background: rgba(16, 185, 129, 0.08);
+      border: 1px solid rgba(16, 185, 129, 0.4);
+    }
+
+    .contrast-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      font-size: 1.05rem;
+    }
+
+    .contrast-list li {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      color: var(--text-primary);
+    }
+
+    /* Layout Component: Hero Metric */
+    .metric-hero {
+      margin: auto 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .metric-value {
+      font-size: clamp(4.5rem, 7vw, 7.5rem);
+      font-weight: 800;
+      line-height: 1;
+      font-family: var(--font-mono);
+      background: linear-gradient(135deg, #818CF8, #34D399);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .metric-label {
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-top: 0.5rem;
+    }
+
+    .metric-quote {
+      margin-top: 1.5rem;
+      font-size: 1.35rem;
+      color: var(--text-primary);
+      max-width: 55ch;
+      line-height: 1.5;
+    }
+
+    /* Navigation & Controls */
+    #progress-bar {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--accent-primary), var(--accent-success));
+      width: 0%;
+      transition: width 0.3s ease;
+      z-index: 100;
+    }
+
+    #slide-counter {
+      position: absolute;
+      bottom: 1.5rem;
+      right: 2rem;
+      font-family: var(--font-mono);
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+      letter-spacing: 0.05em;
+    }
+
+    /* Speaker Notes Modal */
+    #notes-drawer {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: rgba(10, 14, 23, 0.95);
+      backdrop-filter: blur(8px);
+      border-top: 1px solid var(--border-subtle);
+      padding: 1.25rem 2rem;
+      transform: translateY(100%);
+      transition: transform 0.25s ease;
+      z-index: 90;
+      font-size: 0.95rem;
+      color: #CBD5E1;
+      line-height: 1.5;
+    }
+
+    #notes-drawer.open {
+      transform: translateY(0);
+    }
+
+    /* Print / PDF Styles */
+    @media print {
+      body {
+        background: none;
+        overflow: visible;
+      }
+      #presentation-stage {
+        width: 100%;
+        height: auto;
+        box-shadow: none;
+      }
+      .slide {
+        position: relative;
+        page-break-after: always;
+        height: 100vh;
+        opacity: 1;
+        transform: none;
+      }
+      #progress-bar, #slide-counter, #notes-drawer {
+        display: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div id="presentation-stage">
+
+    <!-- SLIDE 1: COVER / TITLE -->
+    <section class="slide active" data-notes="Welcome everyone. Today we are unpacking the complete architectural framework for high-performance scale.">
+      <div>
+        <div class="pill-tag">MASTERCLASS // ARCHITECTURE</div>
+        <h1 class="slide-title">Engineering High-Performance Systems at Scale</h1>
+        <p class="slide-subtitle">A pedagogical masterclass on decoupling state, asynchronous workflows, and zero-downtime reliability.</p>
+      </div>
+      <div style="display: flex; gap: 2rem; align-items: center; border-top: 1px solid var(--border-subtle); padding-top: 1.5rem;">
+        <div>
+          <p style="font-size: 0.8125rem; text-transform: uppercase; color: var(--text-muted); font-weight: 700;">Presenter</p>
+          <p style="font-size: 1.1rem; font-weight: 600;">Dr. Aris Thorne</p>
+        </div>
+        <div>
+          <p style="font-size: 0.8125rem; text-transform: uppercase; color: var(--text-muted); font-weight: 700;">Module</p>
+          <p style="font-size: 1.1rem; font-weight: 600;">System Design 401</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 2: BENTO GRID (THE 3 PILLARS) -->
+    <section class="slide" data-notes="We break scalable architectures into three distinct, decoupled pillars. Notice how each layer isolates failure.">
+      <div>
+        <div class="pill-tag">MODULE 01 // FOUNDATION</div>
+        <h2 class="slide-title">The Three Pillars of Distributed Resilience</h2>
+        <p class="slide-subtitle">How modern systems eliminate single points of failure across the request lifecycle.</p>
+      </div>
+
+      <div class="bento-grid-3">
+        <div class="bento-card">
+          <div>
+            <span class="card-number">01</span>
+            <h3 class="card-heading">Stateless Compute</h3>
+            <p class="card-body">Keep servers ephemeral. Externalize session states into distributed cache clusters for instant elasticity.</p>
+          </div>
+          <div style="font-family: var(--font-mono); font-size: 0.85rem; color: var(--accent-success); font-weight: 700;">
+            ✓ Sub-50ms Auto-Scale
+          </div>
+        </div>
+
+        <div class="bento-card">
+          <div>
+            <span class="card-number">02</span>
+            <h3 class="card-heading">Asynchronous Queues</h3>
+            <p class="card-body">Decouple heavy database ingestion through durable event brokers (Kafka/RabbitMQ) with automatic retry buffers.</p>
+          </div>
+          <div style="font-family: var(--font-mono); font-size: 0.85rem; color: var(--accent-success); font-weight: 700;">
+            ✓ Zero Data Loss
+          </div>
+        </div>
+
+        <div class="bento-card">
+          <div>
+            <span class="card-number">03</span>
+            <h3 class="card-heading">Edge Replication</h3>
+            <p class="card-body">Distribute read replicas geographically to serve 95% of queries within 15 milliseconds of the client.</p>
+          </div>
+          <div style="font-family: var(--font-mono); font-size: 0.85rem; color: var(--accent-success); font-weight: 700;">
+            ✓ 12ms P95 Latency
+          </div>
+        </div>
+      </div>
+
+      <div style="font-size: 0.875rem; color: var(--text-muted);">
+        Navigation: Press ➔ or Space to continue
+      </div>
+    </section>
+
+    <!-- SLIDE 3: TWO-VEHICLE CONTRAST -->
+    <section class="slide" data-notes="Compare the fragile legacy model with the modern event-driven architecture. Point out the cascading timeout hazard.">
+      <div>
+        <div class="pill-tag warning">PARADIGM COMPARISON</div>
+        <h2 class="slide-title">Monolithic Chains vs. Event-Driven Workflows</h2>
+        <p class="slide-subtitle">Why synchronous API chains collapse under traffic spikes.</p>
+      </div>
+
+      <div class="contrast-grid">
+        <div class="contrast-card old-way">
+          <div style="color: var(--accent-danger); font-weight: 700; text-transform: uppercase; font-size: 0.875rem; letter-spacing: 0.05em;">
+            ❌ The Legacy Synchronous Chain
+          </div>
+          <h3 style="font-size: 1.25rem; font-weight: 700;">Tight Coupling & Fragility</h3>
+          <ul class="contrast-list">
+            <li><span>⚠️</span> Microservice A calls B, which calls C, which calls D</li>
+            <li><span>⚠️</span> Any downstream latency triggers connection pool exhaustion</li>
+            <li><span>⚠️</span> Failed requests require manual database rollback scripts</li>
+            <li><span>⚠️</span> Scaling requires oversizing the entire stack</li>
+          </ul>
+        </div>
+
+        <div class="contrast-card new-way">
+          <div style="color: var(--accent-success); font-weight: 700; text-transform: uppercase; font-size: 0.875rem; letter-spacing: 0.05em;">
+            ✨ The Durable Event Architecture
+          </div>
+          <h3 style="font-size: 1.25rem; font-weight: 700;">Isolation & Elastic Resilience</h3>
+          <ul class="contrast-list">
+            <li><span>✓</span> Services publish lightweight events to durable message logs</li>
+            <li><span>✓</span> Downstream consumers process tasks at their own steady rate</li>
+            <li><span>✓</span> Automatic exponential backoff prevents database stampedes</li>
+            <li><span>✓</span> 99.999% availability during traffic spikes</li>
+          </ul>
+        </div>
+      </div>
+
+      <div style="font-size: 0.875rem; color: var(--text-muted);">
+        Key Takeaway: Never block user requests on background compute.
+      </div>
+    </section>
+
+    <!-- SLIDE 4: HERO METRIC / STATISTIC -->
+    <section class="slide" data-notes="Highlight this enterprise benchmark: 84% infrastructure cost reduction after decoupling states.">
+      <div>
+        <div class="pill-tag success">VERIFIED CASE STUDY</div>
+        <h2 class="slide-title">Enterprise Infrastructure Transformation</h2>
+      </div>
+
+      <div class="metric-hero">
+        <div class="metric-value">-84%</div>
+        <div class="metric-label">Cloud Infrastructure Idle Cost</div>
+        <p class="metric-quote">
+          "By decomposing synchronous microservices into durable serverless workflows, our platform handled 10x traffic with zero downtime while slashing monthly compute by $140,000."
+        </p>
+        <p style="margin-top: 1rem; color: var(--text-muted); font-size: 0.95rem;">
+          — Production Benchmark Audit (Enterprise SaaS Case Study)
+        </p>
+      </div>
+
+      <div style="font-size: 0.875rem; color: var(--text-muted); text-align: center;">
+        Validated across 42 Million Monthly API Transactions
+      </div>
+    </section>
+
+    <!-- SLIDE 5: WORKSHOP INTERACTIVE EXERCISE -->
+    <section class="slide" data-notes="Set a 15-minute timer. Instruct participants to check out branch exercise-01 and configure their connection pools.">
+      <div style="display: flex; justify-content: space-between; align-items: flex-start;">
+        <div>
+          <div class="pill-tag warning">⏱️ 15-MINUTE HANDS-ON SPRINT</div>
+          <h2 class="slide-title">Exercise #1: Configure Redis Connection Pooling</h2>
+          <p class="slide-subtitle">Eliminate socket exhaustion under high concurrent load.</p>
+        </div>
+        <div style="background: rgba(245, 158, 11, 0.15); border: 1px solid var(--accent-warning); padding: 0.75rem 1.25rem; border-radius: 12px; text-align: center;">
+          <span style="font-family: var(--font-mono); font-size: 1.5rem; font-weight: 700; color: #FBBF24;">15:00</span>
+          <p style="font-size: 0.75rem; text-transform: uppercase; color: var(--text-muted);">Sprint Timer</p>
+        </div>
+      </div>
+
+      <div style="display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 2rem; margin: auto 0;">
+        <div style="background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: 16px; padding: 1.75rem;">
+          <h3 style="font-size: 1.15rem; font-weight: 700; margin-bottom: 1rem; color: #818CF8;">Sprint Instructions:</h3>
+          <ol style="display: flex; flex-direction: column; gap: 0.75rem; padding-left: 1.25rem; line-height: 1.5; color: var(--text-primary);">
+            <li>Switch to branch: <code style="font-family: var(--font-mono); background: #030712; padding: 2px 6px; border-radius: 4px;">git checkout sprint-01-redis</code></li>
+            <li>Update <code style="font-family: var(--font-mono); background: #030712; padding: 2px 6px; border-radius: 4px;">pool_size = 50</code> and <code style="font-family: var(--font-mono); background: #030712; padding: 2px 6px; border-radius: 4px;">max_idle = 10</code>.</li>
+            <li>Run load generator: <code style="font-family: var(--font-mono); background: #030712; padding: 2px 6px; border-radius: 4px;">npm run bench:pool</code></li>
+          </ol>
+        </div>
+
+        <div style="background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: 16px; padding: 1.75rem;">
+          <h3 style="font-size: 1.15rem; font-weight: 700; margin-bottom: 1rem; color: var(--accent-success);">Deliverable Criteria:</h3>
+          <ul style="display: flex; flex-direction: column; gap: 0.75rem; list-style: none; font-size: 0.95rem;">
+            <li>✓ 0 Connection timeouts</li>
+            <li>✓ Max latency &lt; 25ms</li>
+            <li>✓ Pool reuse efficiency &gt; 92%</li>
+          </ul>
+        </div>
+      </div>
+
+      <div style="font-size: 0.875rem; color: var(--text-muted);">
+        Stuck? Ask in the chat with your terminal output snippet.
+      </div>
+    </section>
+
+    <!-- Global Progress Bar & Counter -->
+    <div id="progress-bar"></div>
+    <div id="slide-counter">01 / 05</div>
+
+    <!-- Collapsible Speaker Notes (Toggle with 'S') -->
+    <div id="notes-drawer">
+      <strong>Speaker Notes:</strong> <span id="notes-content"></span>
+    </div>
+
+  </div>
+
+  <script>
+    // Presentation Navigation Controller
+    const slides = Array.from(document.querySelectorAll('.slide'));
+    const progressBar = document.getElementById('progress-bar');
+    const slideCounter = document.getElementById('slide-counter');
+    const notesDrawer = document.getElementById('notes-drawer');
+    const notesContent = document.getElementById('notes-content');
+    let currentIndex = 0;
+
+    function updateSlide(index) {
+      if (index < 0 || index >= slides.length) return;
+      slides[currentIndex].classList.remove('active');
+      currentIndex = index;
+      slides[currentIndex].classList.add('active');
+
+      // Update progress
+      const progressPercent = ((currentIndex + 1) / slides.length) * 100;
+      progressBar.style.width = `${progressPercent}%`;
+      slideCounter.textContent = `${String(currentIndex + 1).padStart(2, '0')} / ${String(slides.length).padStart(2, '0')}`;
+
+      // Update speaker notes
+      notesContent.textContent = slides[currentIndex].getAttribute('data-notes') || 'No notes for this slide.';
+    }
+
+    // Keyboard Controller
+    window.addEventListener('keydown', (e) => {
+      switch (e.key) {
+        case 'ArrowRight':
+        case ' ':
+        case 'PageDown':
+          e.preventDefault();
+          updateSlide(currentIndex + 1);
+          break;
+        case 'ArrowLeft':
+        case 'PageUp':
+          e.preventDefault();
+          updateSlide(currentIndex - 1);
+          break;
+        case 'Home':
+          e.preventDefault();
+          updateSlide(0);
+          break;
+        case 'End':
+          e.preventDefault();
+          updateSlide(slides.length - 1);
+          break;
+        case 's':
+        case 'S':
+          notesDrawer.classList.toggle('open');
+          break;
+        case 'f':
+        case 'F':
+          if (!document.fullscreenElement) {
+            document.documentElement.requestFullscreen();
+          } else {
+            document.exitFullscreen();
+          }
+          break;
+      }
+    });
+
+    // Touch Support for Mobile / Tablets
+    let startX = 0;
+    window.addEventListener('touchstart', (e) => { startX = e.touches[0].clientX; });
+    window.addEventListener('touchend', (e) => {
+      const diffX = e.changedTouches[0].clientX - startX;
+      if (diffX > 50) updateSlide(currentIndex - 1);
+      if (diffX < -50) updateSlide(currentIndex + 1);
+    });
+
+    // Initialize
+    updateSlide(0);
+  </script>
+</body>
+</html>

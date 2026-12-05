@@ -1,0 +1,33 @@
+﻿# Duplicate Skill Names Across Origins (Differing Hashes)
+
+| Skill Name | Origins & Hashes |
+| :--- | :--- |
+| `aj-wilcox` | `digital-supremacy`: `6a1b57c1`; `global-skills`: `3fe1c173` |
+| `aleyda-solis` | `digital-supremacy`: `e413cb5d`; `global-skills`: `52aa39fa` |
+| `allan-peters` | `digital-supremacy`: `a0d5b169`; `global-skills`: `72d71689` |
+| `alok-kumar-badatia` | `digital-supremacy`: `28d435e4`; `global-skills`: `9cb8e050` |
+| `ben-heath` | `digital-supremacy`: `1cf298b4`; `global-skills`: `ed2b5ee3` |
+| `chaaya-baradhwaaj` | `digital-supremacy`: `fac8580a`; `global-skills`: `bc5279b1` |
+| `chris-kane` | `digital-supremacy`: `acd53a25`; `global-skills`: `2ef78be4` |
+| `cody-plofker` | `digital-supremacy`: `5f1bef9f`; `global-skills`: `3b7792a2` |
+| `femke-van-schoonhoven` | `digital-supremacy`: `0de53d1e`; `global-skills`: `d76197f0` |
+| `gareth-david` | `digital-supremacy`: `6e8f9bbc`; `global-skills`: `ccb7a4e9` |
+| `gary-simon` | `digital-supremacy`: `a93ee998`; `global-skills`: `20b3113c` |
+| `harshil-karia` | `digital-supremacy`: `31d20897`; `global-skills`: `f23f81f6` |
+| `helene-parker` | `digital-supremacy`: `6804509f`; `global-skills`: `12f15edb` |
+| `isaac-rudansky` | `digital-supremacy`: `f5813f62`; `global-skills`: `8930ae5e` |
+| `jessica-walsh` | `digital-supremacy`: `cfecc0e4`; `global-skills`: `7b091d96` |
+| `jon-loomer` | `digital-supremacy`: `8911f52c`; `global-skills`: `c74c3a7c` |
+| `kirk-williams` | `digital-supremacy`: `7ea721fa`; `global-skills`: `d5a3f60a` |
+| `lily-ray` | `digital-supremacy`: `65340e8e`; `global-skills`: `b37fbde9` |
+| `lucas-okeefe` | `digital-supremacy`: `a905aaf1`; `global-skills`: `9038e927` |
+| `mihir-koltharkar` | `digital-supremacy`: `9078d0e8`; `global-skills`: `6591dc8c` |
+| `navah-hopkins` | `digital-supremacy`: `eea3c2c4`; `global-skills`: `d4317300` |
+| `piyush-kukreja` | `digital-supremacy`: `dd9b1741`; `global-skills`: `29357c3c` |
+| `rajeev-mehta` | `digital-supremacy`: `e7996ae6`; `global-skills`: `5831ad41` |
+| `santosh-padhi` | `digital-supremacy`: `8bc41755`; `global-skills`: `e241fe5d` |
+| `saptarshi-prakash` | `digital-supremacy`: `41bb54f1`; `global-skills`: `79bd84fa` |
+| `saurabh-uboweja` | `digital-supremacy`: `5151112a`; `global-skills`: `665d3bd9` |
+| `shrenik-gandhi` | `digital-supremacy`: `e5bba783`; `global-skills`: `adc0723c` |
+| `tejinder-gill` | `digital-supremacy`: `bebaac75`; `global-skills`: `e13751b6` |
+| `umar-tazkeer` | `digital-supremacy`: `e8a9149b`; `global-skills`: `da85d657` |
