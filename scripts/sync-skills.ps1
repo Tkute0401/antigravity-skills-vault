@@ -1,4 +1,4 @@
-﻿param(
+param(
     [string]$VaultPath = "C:\Users\Lenovo\Documents\skills-vault",
     [string]$RootsFile = "",
     [switch]$TestMode,
