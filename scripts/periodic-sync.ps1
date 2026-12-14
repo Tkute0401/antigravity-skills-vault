@@ -34,4 +34,4 @@ if ([PowerCheck]::GetSystemPowerStatus([ref]$status)) {
     }
 }
 
-& powershell.exe -NoProfile -NonInteractive -ExecutionPolicy Bypass -File $SyncScript -VaultPath $VaultPath
+& $SyncScript -VaultPath $VaultPath

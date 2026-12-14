@@ -1,4 +1,4 @@
-param(
+﻿param(
     [string]$VaultPath = "C:\Users\Lenovo\Documents\skills-vault",
     [string]$RootsFile = "",
     [switch]$TestMode,
@@ -196,7 +196,7 @@ try {
             $dupLines += "| ``$($grp.Name)`` | $detail |"
         }
     }
-    if ($dupCount -eq 0) { $dupLines += "| *(none)* | — |" }
+    if ($dupCount -eq 0) { $dupLines += "| *(none)* | - |" }
     Set-Content -Path (Join-Path $VaultDir "DUPLICATES.md") -Value ($dupLines -join "`n") -Encoding UTF8
 
     # Build vault\README.md

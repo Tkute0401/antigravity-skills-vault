@@ -6,18 +6,18 @@ One-way read-only mirror of local Antigravity skills.
 
 ## Counts by Origin
 
-- **Total skill entries:** 1513
-- **Unique skill names:** 1291
+- **Total skill entries:** 1515
+- **Unique skill names:** 1292
 - **Cross-origin differing duplicates:** 29
 
 | Origin ID | Skill Count |
 | :--- | ---: |
 | `agents-home` | 0 |
-| `digital-supremacy` | 222 |
+| `digital-supremacy` | 223 |
 | `digital-supremacy-agent` | 0 |
 | `digital-supremacy-agents` | 0 |
 | `global-plugins` | 0 |
-| `global-skills` | 1291 |
+| `global-skills` | 1292 |
 
 ## Skills Index
 
@@ -237,7 +237,8 @@ One-way read-only mirror of local Antigravity skills.
 | `vaibhav-sisinty` | `digital-supremacy` | Use when you want to think, plan, decide, or create like Vaibhav Sisinty: GrowthSchool founder, ex-Uber & Klook growt... |
 | `val-geisler` | `digital-supremacy` | Val Geisler persona - SaaS email onboarding & retention specialist, host of Churn.fm, creator of the Dinner Party Str... |
 | `varun-j-bansal` | `digital-supremacy` | Varun J. Bansal persona - VP of Growth & Strategy at Kinnect (FCB Group India), ex-FCB/SIX India, Wavemaker, Madison ... |
-| `video-editor` | `digital-supremacy` | End-to-end multi-agent video production & retention editing skill. Combines a bounded (<=4) creative mentor council (... |
+| `video-editor` | `digital-supremacy` | End-to-end multi-agent video production & retention editing skill. Combines an 8-agent creative mentor council (max 1... |
+| `video-editor-effects` | `digital-supremacy` | Deterministic catalog of FFmpeg, ASS, and CPU-safe ONNX cutout effects for 9:16 Reels and 16:9 videos. Enforces platf... |
 | `vince-nero` | `digital-supremacy` | Vince Nero persona - Director of Content Marketing at BuzzStream and former Siege Media strategist. Expert in Digital... |
 | `viraj-sheth` | `digital-supremacy` | Viraj Sheth persona - Co-founder and CEO of Monk Entertainment (Monk-E). Authority on Indian & global creator-led IPs... |
 | `vitaly-friedman` | `digital-supremacy` | Vitaly Friedman persona - Co-founder & Creative Lead of Smashing Magazine, UX consultant, creator of Smart Interface ... |
@@ -1477,7 +1478,8 @@ One-way read-only mirror of local Antigravity skills.
 | `vercel-deployment` | `global-skills` | Expert knowledge for deploying to Vercel with Next.js Use when: vercel, deploy, deployment, hosting, production. |
 | `verification-before-completion` | `global-skills` | Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running ver... |
 | `vexor` | `global-skills` | Vector-powered CLI for semantic file search with a Claude/Codex skill |
-| `video-editor` | `global-skills` | End-to-end multi-agent video production & retention editing skill. Combines a bounded (<=4) creative mentor council (... |
+| `video-editor` | `global-skills` | End-to-end multi-agent video production & retention editing skill. Combines an 8-agent creative mentor council (max 1... |
+| `video-editor-effects` | `global-skills` | Deterministic catalog of FFmpeg, ASS, and CPU-safe ONNX cutout effects for 9:16 Reels and 16:9 videos. Enforces platf... |
 | `vince-nero` | `global-skills` | Vince Nero persona - Director of Content Marketing at BuzzStream and former Siege Media strategist. Expert in Digital... |
 | `vinh-giang` | `global-skills` | Use when seeking talking guidance through the lens of Vinh Giang: voice, vocal tone, speaking, storytelling, stage pr... |
 | `viraj-sheth` | `global-skills` | Viraj Sheth persona - Co-founder and CEO of Monk Entertainment (Monk-E). Authority on Indian & global creator-led IPs... |

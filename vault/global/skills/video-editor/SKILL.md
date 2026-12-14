@@ -1,6 +1,6 @@
 ---
 name: video-editor
-description: End-to-end multi-agent video production & retention editing skill. Combines a bounded (<=4) creative mentor council (Dept 6/7/8) with a local Python + FFmpeg + Whisper + Remotion + optional OpenBMB/VoxCPM2 pipeline to turn Google Drive/local raw footage, B-roll, and optional reference Reels into ready-to-post 9:16 Shorts/Ads and 16:9 YouTube edits.
+description: End-to-end multi-agent video production & retention editing skill. Combines an 8-agent creative mentor council (max 12; Dept 6/7/8) with a local Python + FFmpeg + Whisper + Remotion + optional OpenBMB/VoxCPM2 pipeline to turn Google Drive/local raw footage, B-roll, and optional reference Reels into ready-to-post 9:16 Shorts/Ads and 16:9 YouTube edits.
 category: creative-production
 domain: Creative, Design & Video Production / AI Video Editing & Retention Storytelling
 triggers:
@@ -114,12 +114,20 @@ python -m tools.video_editor.cli ingest --project my-edit --format format_1_shor
      1. Ask the user **once**: *"I didn't find spoken audio or a voiceover file. Do you want to share a recorded `.wav`/`.mp3` file, or should I generate a local AI voiceover with OpenBMB/VoxCPM2?"*
      2. Only after **explicit confirmation**, draft the tight retention script (`<=800` chars per pass, `<=2400` total on CPU) with your Dept 6 scriptwriter, generate voiceover (`audio_voxcpm.generate_voxcpm_voiceover(..., confirmed=True)`), and re-run `analyze`.
 2. **Universal Visual B-Roll Sourcing & Global Asset Library (`global_library` + Open Sourcing):**
-   - **Shared Global Library (`VIDEO_EDITOR_STORAGE_ROOT/global_library/`)**: Reusable SFX (`sfx/transitions/`, `sfx/ambient/`), film texture overlays (`overlays/`), categorized mood music (`music/Background Music/`), vertical BG packs (`packs/CROPDIT_BG_PACK/`), and on-demand Google Drive packs indexed in `drive_sources.json` (e.g., `Motion Background`). Query or pull specific assets on demand without duplicating huge archives:
+   - **Shared Global Library (`VIDEO_EDITOR_STORAGE_ROOT/global_library/`) & License Triage**: Reusable SFX, texture overlays, music beds, and Drive packs indexed in `drive_sources.json` (universal resources Drive folder: `https://drive.google.com/drive/folders/1hRPVbFSnMZCZP-z-0xTSnV-TYITWkL16?usp=sharing`). Suspicious/ripped filenames (`X2Download`, `Boom Library`) are marked `excluded=true` in `LICENSE_REGISTRY.csv` and skipped automatically by resolvers without deleting files; cleared replacements can be recorded via `library --clear` (see `LIBRARY_CLEARING.md`):
      ```powershell
-     python -m tools.video_editor.cli library --list
+     python -m tools.video_editor.cli library --audit-licenses
+     python -m tools.video_editor.cli library --clear "music/clean.wav" --license-kind cc0 --source-url "https://..." --proof "proof.png"
      python -m tools.video_editor.cli library --search "Abstract"
-     python -m tools.video_editor.cli library --pull "CRD BG 05.mp4" --project my-edit
      ```
+   - **Free-Tier LLM Router (`llm`) & Supply Source Gates (`sources`, `broll_sources.json`)**: Hosted calls route through `llm_router.py` (`groq`, `gemini`, `openrouter` `:free`-only, optional `cloudflare` Workers AI with strict daily neuron/quota caps, SHA-256 disk caching, 24h `llm ping` cache, and `KEY_ROTATION=0` default). B-roll sourcing combines local ONNX CLIP ViT-B/32 ranking + Depth Anything V2 SMALL 2.5D parallax (`models/MODELS.md`) with verified open sources (`archive_org`, `nasa`, `wikimedia`, `openverse`), enabled manual drop folders, `framed_landscape` (`width >= 1280`, `height >= 1080`) framing, or 11 procedural templates (`graphic`, `visual_treatments.json`):
+     ```powershell
+     python -m tools.video_editor.cli llm ping
+     python -m tools.video_editor.cli sources assist --project my-edit
+     python -m tools.video_editor.cli sources verify --project my-edit
+     python -m tools.video_editor.cli graphic --project my-edit --template candles_draw --headline "Market Structure"
+     ```
+     `clip.cafe` (`reference_only`) is blocked from rendering, and every render writes `04_output/LICENSE_LEDGER.csv`.
    - **Remain Open Beyond Stored Packs**: `global_library` is a bonus resource pool, NOT a cage. Always source fresh memes, reaction GIFs (`GIPHY`/`Tenor`), free editorial stills (`Openverse`/`Wikimedia Commons`), live webpage captures (`--screenshot-url`), stylized quote/terminal proof cards (`--quote-card`), or custom generated visuals whenever better suited for the exact story beat:
      ```powershell
      python -m tools.video_editor.cli stock --project my-edit --kind all --query "brain MRI scan" --screenshot-url "https://ai.meta.com/blog/tribe-v2-brain-predictive-foundation-model/" --quote-card "@ai_research|TRIBE v2 predicts brain responses across video, audio & text.|Meta FAIR"
@@ -132,37 +140,41 @@ python -m tools.video_editor.cli ingest --project my-edit --format format_1_shor
      ```
    - Visually inspect every generated `stock_*_sheet.jpg` via `read_file` before placing clips into `EditBlueprint.brolls`.
 
-### Phase 4: Beat Sheet, Creative Rules & Pre-Render Edit Review
-1. **Beat Sheet, Taste Memory & Locked Design System**:
-   - Read `.video_editor_storage/global_library/lessons.md`, `golden_examples/`, and `tools/video_editor/design_system.json` (2 fonts max, `#F59E0B`/`#2563EB` palette, `0.25s/0.20s` spring easing, `max_animated_elements <= 2`, 16:9 & 9:16 safe zones) before planning.
-   - Run `python -m tools.video_editor.cli plan --project my-edit` (or `analyze --srt` / `--language mr` for regional/Hinglish speech) to scaffold `03_blueprint/beat_sheet.md` and `02_index/timeline_words.txt`.
-   - **Never build `edit_blueprint.json` from available assets alone**: fill `beat_sheet.md` from what each sentence *means* (`hook`/`claim`/`proof`/`transition`/`CTA`) and pick rich treatments (`talking_head`, `punch_in`, `split_left`/`split_right`, `pip_top_*`, `parallax_25d`, `screen_zoom`, `motion_card`, `full_graphic`) with an explicit `Why`.
-2. **Hard Density, Pacing & Semantic B-Roll Rules**:
-   - **Max Visual Hold**: Never go >`3–5s` (Reels) or >`6–10s` (YouTube) without a visual change unless intentionally holding an emotional/key claim.
-   - **Speaker Presence**: Keep `>= 30–40%` of runtime on the speaker's face; **zero cutaways** on emotional peaks or core thesis claims.
-   - **Scored B-Roll Rule**: Score candidate B-rolls (`score_broll_candidates()`) against each beat; if no high-res clip clears threshold, stay on speaker or generate a custom 1080p animated B-roll.
-   - **MotionCard Discipline & Word Captions**: Max 1 card per `>=10s`, never overlapping, strictly mapped to content (`stat_card` = spoken number/year; `glow_statement` = key quote/punchline, max 2–3; `numbered_card` = explicit list; `title_card` = chapter change, max 1 per chapter; `sunburst_collage` = hook/contrast reset, max 2; `glass_toast` = quick context tag). Default to animated word-level `captions.ass` on Reels (`normalize_hinglish_transcript()`).
-   - **Audio, Craft & Finishing Discipline**: Default to plain **`cut`** with no SFX; reserve `whip`/`crossfade`, `transition_overlays[]` (`0.45s–0.75s`), and layered SFX (`>=1.8s` apart at `-11` to `-14 dB`) for genuine topic or energy shifts. Use `audio_lead_sec` (6–12 frame J/L-cuts), `cut_on` (`emphasis`/`motion`/`beat`), `jump_zoom: "alt_112"` (alternating 100%/112% jump cuts), `unified_grade`, and subtle `film_grain_pct` (`3–6%`) so A-cam, B-roll, and cards share one cohesive filmic look. Broadcast voice chain applies `highpass=85 + afftdn + presence EQ + de-ess + light compression`.
-3. **Hook A/B Variants, 8-Agent Council & Pre-Render Edit Review Gate**:
-   - Run `generate_hook_variants()` to test 2–3 opening hooks (`--hook-only` 15s drafts) and place open loops/pattern interrupts every `~15–20s`, closing with a clear final beat + CTA.
-   - Have the 8-member council review `beat_sheet.md`, reference targets, watch proxies (`02_index/proxies/*_watch.mp4`), and `<USER_TRANSCRIPT>`.
+### Phase 4: Beat Sheet, Brand Kit, Creative Rules & Pre-Render Edit Review
+1. **Brand Kit, Taste Memory & Reference Targets**:
+   - Configure `01_input/brand_kit/brand.json` (overriding `design_system.json` palette/fonts cleanly using OFL fonts in `.video_editor_storage/fonts/`, and optional `disclaimer_text`/`disclaimer_enabled` — never invent legal disclaimers).
+   - Read `.video_editor_storage/global_library/lessons.md`, `golden_examples/`, and `tools/video_editor/design_system.json` (2 fonts max, `0.25s/0.20s` spring easing, `max_animated_elements <= 2`, 16:9 & 9:16 safe zones) before planning.
+   - Run `python -m tools.video_editor.cli plan --project my-edit` (or `analyze --srt` / `--language mr` for regional/Hinglish speech) to scaffold `03_blueprint/beat_sheet.md` and `02_index/timeline_words.txt`, and `plan --review` to write `03_blueprint/targets.json` from `01_input/reference/` (`00_reference/` fallback).
+   - **Never build `edit_blueprint.json` from available assets alone**: fill `beat_sheet.md` from what each sentence *means* (`hook`/`claim`/`proof`/`transition`/`CTA`) and pick rich treatments (`talking_head`, `punch_in`, `split_top_graphic`, `split_left`/`split_right`, `pip_top_*`, `parallax_25d`, `screen_zoom`, `motion_card`, `full_graphic`) with an explicit `Why` and spoken `anchor_phrase`.
+2. **Hard Density, Captions, Transitions, AI Gate, Audio & Polish Rules**:
+   - **Hook & Hold**: Motion + text within `1.0s` (unless `creative_rationale` overrides); never go >`3–5s` (Reels) or >`6–10s` (YouTube) without a visual change; fullscreen graphics capped at `<= 2.8s` (`<=20%` near-black area).
+   - **Speaker Presence**: Keep `>= 40%` of runtime on the speaker's face (talking head + `split_top_graphic` + PiP); **zero cutaways** on emotional peaks or core thesis claims.
+   - **Face-Aware Captions, Fragment Prevention, Content Occlusion, Mic Avoidance & Keyword Pops (`CAPTION_LANES.csv`, `CAPTION_OCCLUSION.csv`, `CAPTION_FRAGMENTS.csv`)**: Snap layout transitions to phrase/word boundaries within `+/-0.30s` (`snap_layout_changes_to_phrases`, cuts stay on word boundaries); do not split phrases across same-layout hard cuts; merge/carry fragments `<2` words or `<0.55s` (except marked `emphasis_words` or sentence-final, never orphan adjacent); shift chest captions touching a detected lavalier mic down `box_h + 12px`; run 0.2s YuNet face tracking + `>=24px` content/card clearance + 5fps pixel occlusion (`<=5%` edge density), preserve Hinglish lowercase function words, and render `BorderStyle=1` `keyword_pops[]` `>=40px` clear of faces & charts.
+   - **AI Asset Gate, Chart Polish, Title Reservation & PiP Legibility**: AI-generated FLUX clips are named `ai_NNN` (`ai_generated=true` in `LICENSE_LEDGER.csv`), require beat+brand prompt validation, `+/-20 deg` palette auto-grading, CLIP relevance >=3.0, depth parallax, and `pip`/`overlay_texture` placement only (`AI_FULLSCREEN_PRIMARY_BLOCKED`). Procedural charts enforce solid non-doji candles (`>=12px`), axis ticks, price-aligned overlays, reserved `>=140px` title zones + `>=24px` gaps above plots across all 11 templates (`audit_template_title_no_overlap`), `1:1` `pip flow_diagram` with `INSTITUTIONS` at `>=58px` final scale (`>=40px` above protected face top), and lit gradient fullscreen layouts (`<=20%` near-black `<24` luma).
+   - **FFmpeg Transitions & Ghosting**: Mix `cut`, `blur_through`, `flash_white` (3-frame ease-out recovering saturation within 10% by `+0.15s`), `zoom_in`, `dissolve`, `wipe_clean`, plus hard-cut peak-aligned optical overlays (`glow_burst`/`light_leak`, `0` crossfade overlap) at `is_topic_change=true` (`is_punchline=true` stays `cut`); block same-angle crossfades (`SAME_ANGLE_CROSSFADE`) and verify ALL transitions via `check_transition_ghosting`.
+   - **Speech Boundary Snapping (`AUDIO_BOUNDARIES.csv`)**: Build `speech_map.json` (PCM VAD + non-script sound detection `>12dB` below speaker, `<0.6s`, adj `>=0.25s` silence), snap cut starts/ends (`-0.10s`/`+0.15s`), trim internal pauses `>0.35s` down to `0.15s` with `punch_in`, and block renders on join pauses `>0.30s` or flagged bursts.
+   - **Blocking Gates (`PRE_SPOKEN_VISUAL` & 40s Cooldown)**: Visual overlays/B-roll/SFX cannot appear before their `anchor_phrase` is spoken (`render --strict` blocks; `plan --review` checks `40s` same-template cooldown and `DISCLAIMER_TEXT_EMPTY`).
+   - **Audio & Finishing**: Layered SFX (`>=1.8s` apart at `-11` to `-14 dB`), `audio_lead_sec`, `cut_on`, `unified_grade` + subtle `film_grain_pct` (`3–6%`), Pillow/FFmpeg fallback cards render at native `1x` canvas resolution (`no 2x supersampling`), broadcast voice chain (`highpass=85 + afftdn + EQ + de-ess + comp`).
+3. **Hook A/B Variants & Pre-Render Edit Review Gate**:
+   - Run `generate_hook_variants()` (`--hook-only` 15s drafts) and place pattern interrupts every `~15–20s`, closing with a clear final beat + CTA.
    - Synthesize into `03_blueprint/edit_blueprint.json` (setting `watermark_zones` if a corner logo exists), then run the **Pre-Render Edit Review Gate** *before* rendering:
      ```powershell
      python -m tools.video_editor.cli plan --project my-edit --review
      ```
-   - Fix any pacing/density/cooldown/template/beat-sheet warnings before running `render` (or enforce with `render --strict`).
+   - Fix any pacing/density/cooldown/template/beat-sheet warnings before running `render` (enforce with `render --strict --client-delivery`).
 
-### Phase 5 & 6: Hook-Only Draft, Full-Res Spot Frames & Automated + Rubric QA
-1. Approve the **15s hook** first (`--hook-only`), then render the full HD master:
+### Phase 5 & 6: Automated Creative Review (`review`), Spot Frames & Rubric QA
+1. Approve the **15s hook** first (`--hook-only`), then render the full HD master & run `review`:
    ```powershell
    python -m tools.video_editor.cli render --project my-edit --hook-only
-   python -m tools.video_editor.cli render --project my-edit --strict
+   python -m tools.video_editor.cli render --project my-edit --strict --client-delivery
+   python -m tools.video_editor.cli review --project my-edit
    ```
-   - Enforces `audit_overlay_safety()`, `PRE_SPOKEN_VISUAL` anchor guards, `_probe_has_audio()` + `SILENT_RENDER_AUDIO` guard, `visual_qa.py` (`measure_jitter_score()`, `check_first_3s_hook()`, `check_headroom_and_eyeline()`, `compare_against_golden_frames()`), `final_preview_dense_grid.jpg`, and **`extract_spot_frames()`** (full-resolution `start`/`mid`/`end` JPEGs in `02_index/sheets/spot_frames/`).
+   - `review` extracts 10–16 decision-point frames into `05_research/review_frames/`, runs deterministic scripted checks (`safe_zones`, `contrast`, `text_face_overlap`, `caption_occlusion`, `caption_fragmentation` writing `CAPTION_FRAGMENTS.csv` & `caption_short_events_sheet.jpg`, `graphic_title_overlap`, `flash_white_recovery`, `motion`, `transition_variety`, `ghost_all_transitions`, `card_spacing`, `caption_density`, `loudness`), executes up to 3 sequential router vision reviewers (`<=2` frames/req, JSON-only with retry-once -> `NOT REVIEWED`), and writes `04_output/REVIEW.md` (`SCRIPTED PASS` + separate vision status).
+   - Enforces `verify_project_sources()`, `write_license_ledger()` (`04_output/LICENSE_LEDGER.csv`), `--client-delivery` UNKNOWN-license blocking, `audit_overlay_safety()`, `PRE_SPOKEN_VISUAL` blocking, `_probe_has_audio()` + `SILENT_RENDER_AUDIO` guard, `visual_qa.py`, `final_preview_dense_grid.jpg`, and `extract_spot_frames()`.
    - Log every rejected edit by category (`broll_relevance`, `pacing`, `typography`, `audio`, `framing`) via `log_qa_failure()` into `global_library/failure_log.jsonl`.
-2. **Mandatory Rubric-Based 8-Agent Review (`>= 7–8` Team Members):**
-   - Reviewers MUST inspect **`04_output/final_ready.mp4`** (or split watch proxies), **`02_index/sheets/spot_frames/*.jpg`** (full-res B-roll & MotionCard frames), and **`02_index/sheets/final_preview_dense_grid.jpg`** via `read_file`.
-   - Each reviewer scores **1–5** on their 4 rubric criteria and **must cite exact timestamps**. Any score `< 4` or missing timestamped evidence is a **`FAIL`**; fix and re-verify until **8/8 score >= 4/5**.
+2. **Visual & Timestamped Inspection**:
+   - Inspect **`04_output/REVIEW.md`**, **`05_research/review_frames/*.jpg`**, **`02_index/sheets/spot_frames/*.jpg`**, and **`02_index/sheets/final_preview_dense_grid.jpg`** directly via `read_file` and verify timestamped evidence before sign-off.
 
 ### Phase 7: Fast Tweaks & Cleanup
 - **Re-render loop** without re-ingesting or re-transcribing:

@@ -2143,11 +2143,21 @@
         "name":  "video-editor",
         "origin_id":  "digital-supremacy",
         "relative_path":  "vault/workspace-digital-supremacy/skills/video-editor",
-        "description":  "End-to-end multi-agent video production \u0026 retention editing skill. Combines a bounded (\u003c=4) creative mentor council (Dept 6/7/8) with a local Python + FFmpeg + Whisper + Remotion + optional OpenBMB/VoxCPM2 pipeline to turn Google Drive/local raw footage, B-roll, and optional reference Reels into ready-to-post 9:16 Shorts/Ads and 16:9 YouTube edits.",
+        "description":  "End-to-end multi-agent video production \u0026 retention editing skill. Combines an 8-agent creative mentor council (max 12; Dept 6/7/8) with a local Python + FFmpeg + Whisper + Remotion + optional OpenBMB/VoxCPM2 pipeline to turn Google Drive/local raw footage, B-roll, and optional reference Reels into ready-to-post 9:16 Shorts/Ads and 16:9 YouTube edits.",
         "file_count":  1,
-        "total_bytes":  18449,
-        "sha256":  "3c668edf48f3303261871be44949c4eac71836f7a78dd9e56e34cb0161841412",
-        "last_modified":  "2026-12-05T00:05:37.4984369Z"
+        "total_bytes":  22180,
+        "sha256":  "1ce151cf1ea7bb990f58ab3293c6a0b3eefcaea2d8faed59cfc82146a7a54c44",
+        "last_modified":  "2026-12-10T18:15:56.2294173Z"
+    },
+    {
+        "name":  "video-editor-effects",
+        "origin_id":  "digital-supremacy",
+        "relative_path":  "vault/workspace-digital-supremacy/skills/video-editor-effects",
+        "description":  "Deterministic catalog of FFmpeg, ASS, and CPU-safe ONNX cutout effects for 9:16 Reels and 16:9 videos. Enforces platform 4:5 safe-zone bounds, Whisper word anchors, and real-number fact gates.",
+        "file_count":  1,
+        "total_bytes":  1992,
+        "sha256":  "a7f3131230766785a5c08d23c432172dcb719d480e593cbeb09e86034bac5065",
+        "last_modified":  "2026-12-10T18:15:56.2400615Z"
     },
     {
         "name":  "vince-nero",
@@ -14543,11 +14553,21 @@
         "name":  "video-editor",
         "origin_id":  "global-skills",
         "relative_path":  "vault/global/skills/video-editor",
-        "description":  "End-to-end multi-agent video production \u0026 retention editing skill. Combines a bounded (\u003c=4) creative mentor council (Dept 6/7/8) with a local Python + FFmpeg + Whisper + Remotion + optional OpenBMB/VoxCPM2 pipeline to turn Google Drive/local raw footage, B-roll, and optional reference Reels into ready-to-post 9:16 Shorts/Ads and 16:9 YouTube edits.",
+        "description":  "End-to-end multi-agent video production \u0026 retention editing skill. Combines an 8-agent creative mentor council (max 12; Dept 6/7/8) with a local Python + FFmpeg + Whisper + Remotion + optional OpenBMB/VoxCPM2 pipeline to turn Google Drive/local raw footage, B-roll, and optional reference Reels into ready-to-post 9:16 Shorts/Ads and 16:9 YouTube edits.",
         "file_count":  1,
-        "total_bytes":  18449,
-        "sha256":  "3c668edf48f3303261871be44949c4eac71836f7a78dd9e56e34cb0161841412",
-        "last_modified":  "2026-12-05T00:05:37.4984369Z"
+        "total_bytes":  22180,
+        "sha256":  "1ce151cf1ea7bb990f58ab3293c6a0b3eefcaea2d8faed59cfc82146a7a54c44",
+        "last_modified":  "2026-12-10T18:15:56.2379031Z"
+    },
+    {
+        "name":  "video-editor-effects",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/video-editor-effects",
+        "description":  "Deterministic catalog of FFmpeg, ASS, and CPU-safe ONNX cutout effects for 9:16 Reels and 16:9 videos. Enforces platform 4:5 safe-zone bounds, Whisper word anchors, and real-number fact gates.",
+        "file_count":  1,
+        "total_bytes":  1992,
+        "sha256":  "a7f3131230766785a5c08d23c432172dcb719d480e593cbeb09e86034bac5065",
+        "last_modified":  "2026-12-10T18:15:56.2461180Z"
     },
     {
         "name":  "vince-nero",
