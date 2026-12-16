@@ -188,3 +188,13 @@ python -m tools.video_editor.cli ingest --project my-edit --format format_1_shor
   ```powershell
   python -m tools.video_editor.cli cleanup --project my-edit --keep-final
   ```
+
+
+## 5. Mandatory Feature & Quality Rules (Zero-Bypass)
+
+1. **Always Emit & Respect `design.md` + `style_bible.md`:** Never render without running `plan` first so `03_blueprint/design.md` (60-30-10 palette, 2 fonts max, safe zones, audio headroom) and `03_blueprint/style_bible.json` (VPM mode, word budget, silence-drop rule, negative rules) are generated and enforced.
+2. **Never Skip the Storyboard & Hook Variants Gate:** For Shorts/Reels, run `plan --project <slug> --hook-variants 3` to generate Trial Reels A/B hooks (`hook_variants.json`) and approve `03_blueprint/storyboard.approved` before final rendering.
+3. **Use Hybrid RRF B-Roll Search & In-Camera Cues:** Let `score_broll_candidates` rank local/Drive B-rolls via BM25 + semantic RRF, and never strip `02_index/editor_cues.json` (`"Editor, ..."` spoken cues).
+4. **Two-Tier Render Discipline:** Always validate timing/layout with `--hook-only` or `--draft-720p` first, then render the final delivery with `--strict --client-delivery --master-quality` (`-crf 16/18 -preset slow`), plus `export-xml` whenever handing off to DaVinci Resolve / Premiere Pro / FCP.
+5. **Multicam & Screen Recordings:** Align multi-cam shoots via `sync-multicam` (`02_index/multicam_sync.json`), and generate a 100px coordinate grid via `grid --image <frame>` before specifying `(cx, cy)` screen-zoom targets.
+6. **Zero-Bypass QA:** Every `review` pass must clear `av_sync_drift` (`<= 80ms` word-boundary tolerance) and `static_motion_guard` (`<= 2.5s` static frames) alongside all 14+ scripted checks.
