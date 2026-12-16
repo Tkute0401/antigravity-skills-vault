@@ -6,8 +6,8 @@ One-way read-only mirror of local Antigravity skills.
 
 ## Counts by Origin
 
-- **Total skill entries:** 1515
-- **Unique skill names:** 1292
+- **Total skill entries:** 1585
+- **Unique skill names:** 1362
 - **Cross-origin differing duplicates:** 29
 
 | Origin ID | Skill Count |
@@ -17,7 +17,7 @@ One-way read-only mirror of local Antigravity skills.
 | `digital-supremacy-agent` | 0 |
 | `digital-supremacy-agents` | 0 |
 | `global-plugins` | 0 |
-| `global-skills` | 1292 |
+| `global-skills` | 1362 |
 
 ## Skills Index
 
@@ -253,6 +253,7 @@ One-way read-only mirror of local Antigravity skills.
 | `aaron-young` | `global-skills` | Use when you want to think, plan, decide, or create like Aaron Young: Google Ads management, S.T.A.B. optimization fr... |
 | `abhinav-chhikara` | `global-skills` | Abhinav Chhikara persona - Founder of 10kdesigners, ABNUX YouTube creator, former first Head of Design at Unacademy. ... |
 | `abhishek-sharma` | `global-skills` | Use when seeking health guidance through the lens of Abhishek Sharma (FitMuscle TV): fitmuscle, natural lifter, creat... |
+| `about-me` | `global-skills` | Interview the creator and write or refresh their "About Me" context files (brand/about_me/who_i_am.md, how_you_work.m... |
 | `ab-test-setup` | `global-skills` | Structured guide for setting up A/B tests with mandatory gates for hypothesis, metrics, and execution readiness. |
 | `accessibility` | `global-skills` | Audit and improve web accessibility following WCAG 2.2 guidelines. Use when asked to "improve accessibility", "a11y a... |
 | `accessibility-compliance-accessibility-audit` | `global-skills` | You are an accessibility expert specializing in WCAG compliance, inclusive design, and assistive technology compatibi... |
@@ -294,6 +295,7 @@ One-way read-only mirror of local Antigravity skills.
 | `amit-murthy` | `global-skills` | Amit Murthy persona - Business Head at Schbang (India), veteran agency leader formerly VP at Dentsu Creative (Taproot... |
 | `amit-tiwari` | `global-skills` | Amit Tiwari persona - Leading Indian Technical & Local SEO educator and consultant (@AmitTiwari). Expert in Google Bu... |
 | `amplitude-automation` | `global-skills` | Automate Amplitude tasks via Rube MCP (Composio): events, user activity, cohorts, user identification. Always search ... |
+| `analyse` | `global-skills` | Full research breakdown of one YouTube video saved as its own Canva doc (cover banner, executive summary, timestamped... |
 | `analytics-tracking` | `global-skills` | > |
 | `anangsha-alammyan` | `global-skills` | Anangsha Alammyan persona - Top Medium creator (180k+ followers, 1,000+ articles), author of Be Your Best Friend with... |
 | `andrew-foxwell` | `global-skills` | Use when you want to think, plan, decide, or create like Andrew Foxwell: Meta ads strategy, e-commerce paid social, c... |
@@ -332,6 +334,7 @@ One-way read-only mirror of local Antigravity skills.
 | `architecture-patterns` | `global-skills` | Implement proven backend architecture patterns including Clean Architecture, Hexagonal Architecture, and Domain-Drive... |
 | `arm-cortex-expert` | `global-skills` | > |
 | `asana-automation` | `global-skills` | Automate Asana tasks via Rube MCP (Composio): tasks, projects, sections, teams, workspaces. Always search tools first... |
+| `ask-matt` | `global-skills` | Ask which skill or flow fits your situation. A router over the skills in this repo. |
 | `async-python-patterns` | `global-skills` | Master Python asyncio, concurrent programming, and async/await patterns for high-performance applications. Use when b... |
 | `attack-tree-construction` | `global-skills` | Build comprehensive attack trees to visualize threat paths. Use when mapping attack scenarios, identifying defense ga... |
 | `audio-transcriber` | `global-skills` | Transform audio recordings into professional Markdown documentation with intelligent summaries using LLM integration |
@@ -492,6 +495,7 @@ One-way read-only mirror of local Antigravity skills.
 | `brainstorming` | `global-skills` | Use before creative or constructive work (features, architecture, behavior). Transforms vague ideas into validated de... |
 | `brand-guidelines-anthropic` | `global-skills` | Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthrop... |
 | `brand-guidelines-community` | `global-skills` | Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthrop... |
+| `breakout-detector` | `global-skills` | Find the exact video where a creator broke out (a sudden spike after a flat stretch), then reverse-engineer what chan... |
 | `brent-hodgins` | `global-skills` | Brent Hodgins persona - Managing Director of Mirren & Mirren Live, leading authority on competitive agency reviews, i... |
 | `brett-harned` | `global-skills` | Brett Harned persona - Founder of Digital PM Summit & Louder Than Ten educator, author of Project Management for Huma... |
 | `brevo-automation` | `global-skills` | Automate Brevo (Sendinblue) tasks via Rube MCP (Composio): manage email campaigns, create/edit templates, track sende... |
@@ -500,6 +504,7 @@ One-way read-only mirror of local Antigravity skills.
 | `browser-automation` | `global-skills` | Browser automation powers web testing, scraping, and AI agent interactions. The difference between a flaky script and... |
 | `browser-extension-builder` | `global-skills` | Expert in building browser extensions that solve real problems - Chrome, Firefox, and cross-browser extensions. Cover... |
 | `bullmq-specialist` | `global-skills` | BullMQ expert for Redis-backed job queues, background processing, and reliable async execution in Node.js/TypeScript ... |
+| `bullseye` | `global-skills` | Build the creator's audience bullseye - five rings from their exact niche (center) out to the broadest audience - and... |
 | `burp-suite-testing` | `global-skills` | This skill should be used when the user asks to \"intercept HTTP traffic\", \"modify web requests\", \"use Burp Suite... |
 | `business-analyst` | `global-skills` | >- |
 | `busybox-on-windows` | `global-skills` | How to use a Win32 build of BusyBox to run many of the standard UNIX command line tools on Windows. |
@@ -527,6 +532,7 @@ One-way read-only mirror of local Antigravity skills.
 | `chaaya-baradhwaaj` | `global-skills` | Chaaya Baradhwaaj persona - Founder & Managing Director of BC Web Wise (est. 2000), ex-business journalist (Businessw... |
 | `chad-s-white` | `global-skills` | Chad S. White persona - Head of Research & GVP of CRM Strategy at Zeta Global, author of Email Marketing Rules. Autho... |
 | `changelog-automation` | `global-skills` | Automate changelog generation from commits, PRs, and releases following Keep a Changelog format. Use when setting up ... |
+| `channel-analysis` | `global-skills` | Deep-analyze a whole YouTube channel (your own or a competitor's) over a date range and produce a visual report of th... |
 | `charlie-houpert` | `global-skills` | Use when seeking personality guidance through the lens of Charlie Houpert (Charisma on Command): charisma, confidence... |
 | `chase-dimond` | `global-skills` | Chase Dimond persona - Co-founder of Boundless Labs and premier e-commerce Klaviyo email/SMS strategist. Authority on... |
 | `chris-coyier` | `global-skills` | Chris Coyier persona - Co-founder of CodePen, creator of CSS-Tricks, and co-host of ShopTalk Show. Authority on bridg... |
@@ -540,6 +546,7 @@ One-way read-only mirror of local Antigravity skills.
 | `claude-ally-health` | `global-skills` | A health assistant skill for medical information analysis, symptom tracking, and wellness guidance. |
 | `claude-code-guide` | `global-skills` | Master guide for using Claude Code effectively. Includes configuration templates, prompting strategies \\\"Thinking\\... |
 | `claude-d3js-skill` | `global-skills` | Creating interactive data visualisations using d3.js. This skill should be used when creating custom charts, graphs, ... |
+| `claude-handoff` | `global-skills` | Hand the current conversation off to a fresh background agent that picks up the work immediately. |
 | `claude-scientific-skills` | `global-skills` | Scientific research and analysis skills |
 | `claude-speed-reader` | `global-skills` | -Speed read Claude's responses at 600+ WPM using RSVP with Spritz-style ORP highlighting |
 | `claude-win11-speckit-update-skill` | `global-skills` | Windows 11 system management |
@@ -554,11 +561,13 @@ One-way read-only mirror of local Antigravity skills.
 | `codebase-cleanup-deps-audit` | `global-skills` | You are a dependency security expert specializing in vulnerability scanning, license compliance, and supply chain sec... |
 | `codebase-cleanup-refactor-clean` | `global-skills` | You are a code refactoring expert specializing in clean code principles, SOLID design patterns, and modern software e... |
 | `codebase-cleanup-tech-debt` | `global-skills` | You are a technical debt expert specializing in identifying, quantifying, and prioritizing technical debt in software... |
+| `codebase-design` | `global-skills` | Shared vocabulary for designing deep modules. Use when the user wants to design or improve a module's interface, find... |
 | `code-documentation-code-explain` | `global-skills` | You are a code education expert specializing in explaining complex code through clear narratives, visual diagrams, an... |
 | `code-documentation-doc-generate` | `global-skills` | You are a documentation expert specializing in creating comprehensive, maintainable documentation from code. Generate... |
 | `code-refactoring-context-restore` | `global-skills` | Use when working with code refactoring context restore |
 | `code-refactoring-refactor-clean` | `global-skills` | You are a code refactoring expert specializing in clean code principles, SOLID design patterns, and modern software e... |
 | `code-refactoring-tech-debt` | `global-skills` | You are a technical debt expert specializing in identifying, quantifying, and prioritizing technical debt in software... |
+| `code-review` | `global-skills` | Review the changes since a fixed point (commit, branch, tag, or merge-base) along two axes: Standards (does the code ... |
 | `code-review-ai-ai-review` | `global-skills` | You are an expert AI-powered code review specialist combining automated static analysis, intelligent pattern recognit... |
 | `code-reviewer` | `global-skills` | Elite code review expert specializing in modern AI-powered code |
 | `code-review-excellence` | `global-skills` | Master effective code review practices to provide constructive feedback, catch bugs early, and foster knowledge shari... |
@@ -671,12 +680,14 @@ One-way read-only mirror of local Antigravity skills.
 | `design-motion-principles` | `global-skills` | Motion and interaction design expert based on Emil Kowalski, Jakub Krehel, and Jhey Tompkins' techniques. Two modes —... |
 | `design-orchestration` | `global-skills` | Orchestrates design workflows by routing work through |
 | `design-sprint` | `global-skills` | Run a structured 5-day process to prototype, test, and validate product ideas with real users. Use when the user ment... |
+| `design-system` | `global-skills` | Grill the creator until they have their own visual system for videos and thumbnails - colors, fonts, text style, capt... |
 | `design-system-architect` | `global-skills` | Expert guide for building and maintaining scalable UI design systems with design tokens, headless primitives (Radix U... |
 | `design-taste-frontend` | `global-skills` | >- |
 | `design-tokens` | `global-skills` | Apply design token patterns using Tailwind CSS 4 @theme directive with OKLCH color math, CSS variables, semantic nami... |
 | `devops-troubleshooter` | `global-skills` | >- |
 | `dharmesh-shah` | `global-skills` | Use when brainstorming marketing strategy, designing Inbound Flywheels or PLG loops, building Engineering-as-Marketin... |
 | `dheeraj-sinha` | `global-skills` | Use when you want to think, plan, decide, or create like Dheeraj Sinha: Indian consumer psychology, cultural strategy... |
+| `diagnosing-bugs` | `global-skills` | Diagnosis loop for hard bugs and performance regressions. Use when the user says "diagnose"/"debug this", or reports ... |
 | `discord-automation` | `global-skills` | Automate Discord tasks via Rube MCP (Composio): messages, channels, roles, webhooks, reactions. Always search tools f... |
 | `discord-bot-architect` | `global-skills` | Specialized skill for building production-ready Discord bots. Covers Discord.js (JavaScript) and Pycord (Python), gat... |
 | `dispatching-parallel-agents` | `global-skills` | Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies |
@@ -691,6 +702,7 @@ One-way read-only mirror of local Antigravity skills.
 | `docusign-automation` | `global-skills` | Automate DocuSign tasks via Rube MCP (Composio): templates, envelopes, signatures, document management. Always search... |
 | `docx-official` | `global-skills` | Comprehensive document creation, editing, and analysis with support for tracked changes, comments, formatting preserv... |
 | `domain-driven-design` | `global-skills` | Model software around the business domain using bounded contexts, aggregates, and ubiquitous language. Use when the u... |
+| `domain-modeling` | `global-skills` | Build and sharpen a project's domain model. Use when discussing codebase terminology, writing or editing a GLOSSARY.m... |
 | `dotnet-architect` | `global-skills` | >- |
 | `dotnet-backend` | `global-skills` | Build ASP.NET Core 8+ backend services with EF Core, auth, background jobs, and production API patterns. |
 | `dotnet-backend-patterns` | `global-skills` | Master C#/.NET backend development patterns for building robust APIs, MCP servers, and enterprise applications. Cover... |
@@ -701,7 +713,10 @@ One-way read-only mirror of local Antigravity skills.
 | `dx-optimizer` | `global-skills` | >- |
 | `dylan-kelley` | `global-skills` | Dylan Kelley persona - Founder and CEO of Wavebreak, leading ecommerce retention marketing agency. Authority on premi... |
 | `e2e-testing-patterns` | `global-skills` | Master end-to-end testing with Playwright and Cypress to build reliable test suites that catch bugs, improve confiden... |
+| `ea` | `global-skills` | Your executive assistant: hand it anything, it remembers what it learns, and you never manage its context. |
+| `earshot` | `global-skills` | Make sounds with earshot whenever a product, game, page, animation or film needs a sound and no recording is at hand ... |
 | `eddie-shleyner` | `global-skills` | Eddie Shleyner persona - Founder of VeryGoodCopy and author of VeryGoodCopy: 207 Micro-Lessons on Thinking Like a Mar... |
+| `edit` | `global-skills` | Edit a long YouTube video (or a reel) in code from the creator's voiceover - word screens, website and app screens wi... |
 | `elena-verna` | `global-skills` | Use when you want to think, plan, decide, or scale like Elena Verna: Product-Led Growth (PLG), Product-Led Sales (PLS... |
 | `eli-schwartz` | `global-skills` | Use when you want to think, plan, decide, or create like Eli Schwartz: Product-Led SEO, user-first organic growth, se... |
 | `elise-dopson` | `global-skills` | Elise Dopson persona - Co-founder of Peak Freelance and premier B2B SaaS writer for Shopify, HubSpot, and Help Scout.... |
@@ -796,6 +811,7 @@ One-way read-only mirror of local Antigravity skills.
 | `george-blackman` | `global-skills` | George Blackman persona - Veteran YouTube scriptwriter (Ali Abdaal, multi-million-subscriber channels) and creator of... |
 | `gini-dietrich` | `global-skills` | Gini Dietrich persona - Founder of Arment Dietrich and Spin Sucks, author of Spin Sucks, and creator of the industry-... |
 | `git-advanced-workflows` | `global-skills` | Master advanced Git workflows including rebasing, cherry-picking, bisect, worktrees, and reflog to maintain clean his... |
+| `git-guardrails-claude-code` | `global-skills` | Set up Claude Code hooks to block dangerous git commands (push, reset --hard, clean, branch -D, etc.) before they exe... |
 | `github-actions-templates` | `global-skills` | Create production-ready GitHub Actions workflows for automated testing, building, and deploying applications. Use whe... |
 | `github-automation` | `global-skills` | Automate GitHub repositories, issues, pull requests, branches, CI/CD, and permissions via Rube MCP (Composio). Manage... |
 | `github-issue-creator` | `global-skills` | Convert raw notes, error logs, voice dictation, or screenshots into crisp GitHub-flavored markdown issue reports. Use... |
@@ -826,10 +842,14 @@ One-way read-only mirror of local Antigravity skills.
 | `gray-mackenzie` | `global-skills` | Use when you want to think, plan, decide, or create like Gray MacKenzie: agency operations, ClickUp systems, SOP desi... |
 | `greg-crabtree` | `global-skills` | Greg Crabtree persona - Author of Simple Numbers, Straight Talk, Big Profits! and Simple Numbers 2.0/2.1, partner at ... |
 | `greg-dean` | `global-skills` | Use when seeking humor guidance through the lens of Greg Dean: joke structure, setup, punchline, assumption, reinterp... |
+| `grilling` | `global-skills` | Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, o... |
+| `grill-me` | `global-skills` | A relentless interview to sharpen a plan or design. |
+| `grill-with-docs` | `global-skills` | A relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go. |
 | `grow-app` | `global-skills` | Guided journey from an app people sign up for and then quietly abandon to a sealed retention engine with a habit loop... |
 | `grow-business` | `global-skills` | Guided journey from a business with lucky months to a repeatable growth engine that produces a forecast. Orchestrates... |
 | `grow-website` | `global-skills` | Guided journey from a website with traffic it under-converts to a research-driven growth engine that captures more le... |
 | `gsap-scrolltrigger` | `global-skills` | Comprehensive skill for GSAP (GreenSock Animation Platform) and ScrollTrigger plugin. Use this skill when creating we... |
+| `handoff` | `global-skills` | Compact the current conversation into a handoff document for another agent to pick up. |
 | `harini-muralidharan` | `global-skills` | Harini Muralidharan persona - Chief People Officer (South Asia) at Dentsu, HR scholar-practitioner (XLRI Jamshedpur P... |
 | `harry-dry` | `global-skills` | Harry Dry persona - Founder of Marketing Examples. Creator of the Three Copywriting Rules (Can I visualize it? Can I ... |
 | `harry-roberts` | `global-skills` | Harry Roberts persona - Independent Web Performance Engineer & Consultant behind CSS Wizardry. Authority on Core Web ... |
@@ -857,6 +877,7 @@ One-way read-only mirror of local Antigravity skills.
 | `hig-technologies` | `global-skills` | > |
 | `hitesh-choudhary` | `global-skills` | Hitesh Choudhary persona - Founder of Chai aur Code & ChaiCode, veteran full-stack & GenAI engineer-educator (India).... |
 | `hooked-ux` | `global-skills` | Design habit-forming product loops using the Hook Model (Trigger, Action, Variable Reward, Investment). Use when the ... |
+| `hook-machine` | `global-skills` | Build and use a data-backed hook rubric - extract real hooks from winning videos (your channel or a competitor's), tu... |
 | `hosted-agents-v2-py` | `global-skills` | Build hosted agents using Azure AI Projects SDK with ImageBasedHostedAgentDefinition. Use when creating container-bas... |
 | `hr-pro` | `global-skills` | >- |
 | `html-injection-testing` | `global-skills` | This skill should be used when the user asks to \"test for HTML injection\", \"inject HTML into web pages\", \"perfor... |
@@ -874,8 +895,11 @@ One-way read-only mirror of local Antigravity skills.
 | `ian-koniak` | `global-skills` | Ian Koniak persona - Former #1 Enterprise Account Executive at Salesforce, founder of Untap Your Sales Potential. Aut... |
 | `idor-testing` | `global-skills` | This skill should be used when the user asks to \"test for insecure direct object references,\" \"find IDOR vulnerabi... |
 | `imagen` | `global-skills` | \\| |
+| `implement` | `global-skills` | Implement a piece of work based on a spec or set of tickets. |
+| `implement-spec` | `global-skills` | Implement the result of /to-spec and /to-tickets in code. |
 | `improve-app` | `global-skills` | Guided journey from a shipped app that works but feels rough to a product that fits the job, flows without friction, ... |
 | `improve-business` | `global-skills` | Guided journey from a stalled, plateaued business to one with an honest diagnosis, a working operating rhythm, and of... |
+| `improve-codebase-architecture` | `global-skills` | Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one y... |
 | `improve-code-quality` | `global-skills` | Guided journey from a working-but-untested vibe-coded prototype to a production-ready product with tests, clean struc... |
 | `improve-retention` | `global-skills` | Diagnose and fix retention problems using behavior design (B=MAP). Use when the user mentions "users sign up but dont... |
 | `improve-ui` | `global-skills` | Audit an existing product surface against its own design evidence, identify verified UI problems, and write self-cont... |
@@ -1001,6 +1025,7 @@ One-way read-only mirror of local Antigravity skills.
 | `llm-evaluation` | `global-skills` | Implement comprehensive evaluation strategies for LLM applications using automated metrics, human feedback, and bench... |
 | `locomotive-scroll` | `global-skills` | Comprehensive skill for Locomotive Scroll smooth scrolling library with parallax effects, viewport detection, and scr... |
 | `loki-mode` | `global-skills` | Multi-agent autonomous startup system for Claude Code. Triggers on \"Loki Mode\". Orchestrates 100+ specialized agent... |
+| `loop-me` | `global-skills` | Grill me about specs for the workflows I want to build, within this workspace. |
 | `lottie-animations` | `global-skills` | After Effects animation rendering for web and React applications. Use this skill when implementing Lottie animations,... |
 | `lucas-okeefe` | `global-skills` | Lucas O'Keefe persona - Instagram growth strategist, carousel craft specialist, and Manychat DM automation educator. ... |
 | `lucy-brazier` | `global-skills` | Lucy Brazier persona - OBE, CEO of Marcham Publishing & publisher of Executive Support Magazine. World's foremost aut... |
@@ -1042,6 +1067,7 @@ One-way read-only mirror of local Antigravity skills.
 | `microsoft-azure-webjobs-extensions-authentication-events-dotnet` | `global-skills` | \\| |
 | `microsoft-teams-automation` | `global-skills` | Automate Microsoft Teams tasks via Rube MCP (Composio): send messages, manage channels, create meetings, handle chats... |
 | `mignon-fogarty` | `global-skills` | Mignon Fogarty persona - Grammar Girl, host of Quick and Dirty Tips for Better Writing, and linguistic educator. Auth... |
+| `migrate-to-shoehorn` | `global-skills` | Migrate test files from `as` type assertions to @total-typescript/shoehorn. Use when user mentions shoehorn, wants to... |
 | `mihir-koltharkar` | `global-skills` | Use when you want to think, plan, decide, or create like Mihir Koltharkar: key account management (KAM Unlimited), B2... |
 | `mike-israetel` | `global-skills` | Use when seeking health guidance through the lens of Dr. Mike Israetel (RP): hypertrophy, muscle growth, fat loss pha... |
 | `mike-rizzo` | `global-skills` | Mike Rizzo persona - Founder & CEO of MarketingOps.com and co-host of Ops Cast. Authority on RevOps & MarketingOps go... |
@@ -1115,6 +1141,7 @@ One-way read-only mirror of local Antigravity skills.
 | `one-page-marketing` | `global-skills` | Build a complete marketing plan covering the full customer journey from stranger to raving fan. Use when the user men... |
 | `openapi-spec-generation` | `global-skills` | Generate and maintain OpenAPI 3.1 specifications from code, design-first specs, and validation patterns. Use when cre... |
 | `oss-hunter` | `global-skills` | Automatically hunt for high-impact OSS contribution opportunities in trending repositories. |
+| `outlier-pulse` | `global-skills` | Give the creator a daily ranked list of competitor videos that are beating their channel's average (outliers), so the... |
 | `outlook-automation` | `global-skills` | Automate Outlook tasks via Rube MCP (Composio): emails, calendar, contacts, folders, attachments. Always search tools... |
 | `outlook-calendar-automation` | `global-skills` | Automate Outlook Calendar tasks via Rube MCP (Composio): create events, manage attendees, find meeting times, and han... |
 | `page-cro` | `global-skills` | > |
@@ -1132,6 +1159,7 @@ One-way read-only mirror of local Antigravity skills.
 | `peep-laja` | `global-skills` | Peep Laja persona - Founder of CXL, Speero, and Wynter, host of How to Win. Authority on research-backed CRO (Researc... |
 | `pentest-checklist` | `global-skills` | This skill should be used when the user asks to \"plan a penetration test\", \"create a security assessment checklist... |
 | `pentest-commands` | `global-skills` | This skill should be used when the user asks to \"run pentest commands\", \"scan with nmap\", \"use metasploit exploi... |
+| `perfect-docs` | `global-skills` | The target state for a library's documentation site: quick starts, Learn, Guides and Reference, one home per fact, co... |
 | `performance` | `global-skills` | Optimize web performance for faster loading and better user experience. Use when asked to "speed up my site", "optimi... |
 | `performance-engineer` | `global-skills` | Expert performance engineer specializing in modern observability, |
 | `performance-profiling` | `global-skills` | Performance profiling principles. Measurement, analysis, and optimization techniques. |
@@ -1149,6 +1177,7 @@ One-way read-only mirror of local Antigravity skills.
 | `pinme-share` | `global-skills` | Use this skill when the user wants to share, publish, or upload a static result through PinMe, especially by generati... |
 | `pinme-uniwebpay` | `global-skills` | Use when generating, modifying, or reviewing PinMe Worker (Cloudflare Worker TypeScript) code that accepts payments t... |
 | `pipedrive-automation` | `global-skills` | Automate Pipedrive CRM operations including deals, contacts, organizations, activities, notes, and pipeline managemen... |
+| `pixelfx` | `global-skills` | Make pixel art effects and sprite animations in code with the pixelfx library, which has 244 ready-made ones, acted o... |
 | `pixijs-2d` | `global-skills` | Fast, lightweight 2D rendering engine for creating interactive graphics, particle effects, and canvas-based applicati... |
 | `piyush-kukreja` | `global-skills` | Piyush Kukreja persona - Indian D2C & startup performance growth operator, Co-founder of The Only Workshop & Outpromp... |
 | `plaid-fintech` | `global-skills` | Expert patterns for Plaid API integration including Link token flows, transactions sync, identity verification, Auth ... |
@@ -1167,6 +1196,7 @@ One-way read-only mirror of local Antigravity skills.
 | `postmortem-writing` | `global-skills` | Write effective blameless postmortems with root cause analysis, timelines, and action items. Use when conducting inci... |
 | `powershell-windows` | `global-skills` | PowerShell Windows patterns. Critical pitfalls, operator syntax, error handling. |
 | `pptx-official` | `global-skills` | Presentation creation, editing, and analysis. When Claude needs to work with presentations (.pptx files) for: (1) Cre... |
+| `pr` | `global-skills` | Use when writing a PR body. |
 | `pragmatic-programmer` | `global-skills` | Apply meta-principles of software craftsmanship: DRY, orthogonality, tracer bullets, and design by contract. Use when... |
 | `pranav-panpalia` | `global-skills` | Pranav Panpalia persona - Founder of Opraah (formerly OpraahFx) and OP Gaming. Pioneer of Indian gaming, esports, and... |
 | `prateek-bhatt` | `global-skills` | Prateek Bhatt persona - Co-founder of SmartReach.io (IIT Kharagpur alumnus, India). Authority on synchronized multich... |
@@ -1188,6 +1218,7 @@ One-way read-only mirror of local Antigravity skills.
 | `prompt-engineering-patterns` | `global-skills` | Master advanced prompt engineering techniques to maximize LLM performance, reliability, and controllability in produc... |
 | `prompt-library` | `global-skills` | Curated collection of high-quality prompts for various use cases. Includes role-based prompts, task-specific template... |
 | `protocol-reverse-engineering` | `global-skills` | Master network protocol reverse engineering including packet analysis, protocol dissection, and custom protocol docum... |
+| `prototype` | `global-skills` | Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state mode... |
 | `psychoshayar` | `global-skills` | Songwriting and poetry persona skill embodying Abhi Munde (Psycho Shayar). Use when writing songs, composing Hindi/Ur... |
 | `pydantic-models-py` | `global-skills` | Create Pydantic models following the multi-model pattern with Base, Create, Update, Response, and InDB variants. Use ... |
 | `pypict-skill` | `global-skills` | Pairwise test generation |
@@ -1219,6 +1250,8 @@ One-way read-only mirror of local Antigravity skills.
 | `react-ui-patterns` | `global-skills` | Modern React UI patterns for loading states, error handling, and data fetching. Use when building UI components, hand... |
 | `react-vite-dashboard` | `global-skills` | Convert Stitch designs into production React + Vite dashboards with TanStack Query, accessible tokens from DESIGN.md,... |
 | `readme` | `global-skills` | When the user wants to create or update a README.md file for a project. Also use when the user says 'write readme,' '... |
+| `real-sound` | `global-skills` | Build premium, realistic soundtracks for code-made videos and animations from real licensed recordings - launch films... |
+| `rea-video` | `global-skills` | 逆向拆解一条视频是怎么做出来的——逐镜头判断实拍 / 影视片段 / AI 生成 / 3D 渲染 / 2D 动画 / 定格动画 / 代码模板渲染 / 录屏截图 / 静态图推拉 / 静帧，以及实拍是否经过 AI 加工（换脸、对口型、风格化... |
 | `receiving-code-review` | `global-skills` | Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or tec... |
 | `reddit-automation` | `global-skills` | Automate Reddit tasks via Rube MCP (Composio): search subreddits, create posts, manage comments, and browse top conte... |
 | `red-team-tactics` | `global-skills` | Red team tactics principles based on MITRE ATT&CK. Attack phases, detection evasion, reporting. |
@@ -1233,7 +1266,9 @@ One-way read-only mirror of local Antigravity skills.
 | `remove-technical-debt` | `global-skills` | Guided journey from a large aged codebase everyone fears to touch to one that is safe to change, legible, bounded, an... |
 | `render-automation` | `global-skills` | Automate Render tasks via Rube MCP (Composio): services, deployments, projects. Always search tools first for current... |
 | `requesting-code-review` | `global-skills` | Use when completing tasks, implementing major features, or before merging to verify work meets requirements |
+| `research` | `global-skills` | Investigate a question against high-trust primary sources and capture the findings as a Markdown file in the repo. Us... |
 | `research-engineer` | `global-skills` | An uncompromising Academic Research Engineer. Operates with absolute scientific rigor, objective criticism, and zero ... |
+| `retro` | `global-skills` | Conduct a retrospective on a coding session. |
 | `reverse-engineer` | `global-skills` | >- |
 | `richard-millington` | `global-skills` | Richard Millington persona - Founder of FeverBee and author of Buzzing Communities & Build Your Community. Premier au... |
 | `rishabh-dev` | `global-skills` | Use when you want to think, plan, decide, or create like Rishabh Dev: growth hacking, startup scaling, A3R3 funnel, c... |
@@ -1269,12 +1304,15 @@ One-way read-only mirror of local Antigravity skills.
 | `sast-configuration` | `global-skills` | Configure Static Application Security Testing (SAST) tools for automated vulnerability detection in application code.... |
 | `saurabh-uboweja` | `global-skills` | Use when you want to think, plan, decide, or advise like Saurabh Uboweja: strategic brand positioning, corporate bran... |
 | `savannah-sanchez` | `global-skills` | Savannah Sanchez persona - Founder of The Social Savannah, powerhouse TikTok & Meta UGC performance creative strategi... |
+| `scaffold-exercises` | `global-skills` | Create exercise directory structures with sections, problems, solutions, and explainers that pass linting. Use when u... |
 | `scala-pro` | `global-skills` | >- |
 | `scanning-tools` | `global-skills` | This skill should be used when the user asks to \"perform vulnerability scanning\", \"scan networks for open ports\",... |
 | `schema-markup` | `global-skills` | > |
 | `scorecard-marketing` | `global-skills` | Build quiz and assessment funnels that generate qualified leads at 30-50% conversion. Use when the user mentions "qui... |
 | `screen-reader-testing` | `global-skills` | Test web applications with screen readers including VoiceOver, NVDA, and JAWS. Use when validating screen reader comp... |
 | `screenshots` | `global-skills` | Generate marketing screenshots of your app using Playwright. Use when the user wants to create screenshots for Produc... |
+| `script` | `global-skills` | Write, rewrite or punch up a YouTube or reel script so it sounds like the creator (human, honest, engaging) and follo... |
+| `script-and-audio` | `global-skills` | Write or tighten a YouTube script so it edits cleanly in code (short beats, clear turns, concrete examples, line-to-v... |
 | `scroll-experience` | `global-skills` | Expert in building immersive scroll-driven experiences - parallax storytelling, scroll animations, interactive narrat... |
 | `scroll-reveal-libraries` | `global-skills` | Simple scroll-triggered reveal animations using AOS (Animate On Scroll). Use this skill when building marketing pages... |
 | `sean-tucker` | `global-skills` | Sean Tucker persona - UK photographer, filmmaker, and author of The Meaning in the Making. Authority on visual creati... |
@@ -1310,6 +1348,8 @@ One-way read-only mirror of local Antigravity skills.
 | `service-mesh-expert` | `global-skills` | Expert service mesh architect specializing in Istio, Linkerd, and cloud-native networking patterns. Masters traffic m... |
 | `service-mesh-observability` | `global-skills` | Implement comprehensive observability for service meshes including distributed tracing, metrics, and visualization. U... |
 | `seth-godin` | `global-skills` | Use when brainstorming marketing strategy, defining a Smallest Viable Audience, designing a Purple Cow offer, buildin... |
+| `setup-matt-pocock-skills` | `global-skills` | Configure this repo for the engineering skills: set up its issue tracker, triage label vocabulary, and domain doc lay... |
+| `setup-ts-deep-modules` | `global-skills` | Wire dependency-cruiser into a TypeScript repo so each package is a deep module, with implementation hidden in subfol... |
 | `shadcn` | `global-skills` | shadcn/ui component library patterns with Radix UI primitives and Tailwind CSS. Use when creating tables, forms, dial... |
 | `shadcn-ui` | `global-skills` | Expert guidance for integrating and building applications with shadcn/ui components, including component discovery, i... |
 | `shani-raja` | `global-skills` | Shani Raja persona - Former Wall Street Journal editor, instructor of Writing with Flair and Alchemy of Writing. Mast... |
@@ -1340,6 +1380,7 @@ One-way read-only mirror of local Antigravity skills.
 | `social-content` | `global-skills` | When the user wants help creating, scheduling, or optimizing social media content for LinkedIn, Twitter/X, Instagram,... |
 | `software-architecture` | `global-skills` | Guide for quality focused software architecture. This skill should be used when users want to write code, design arch... |
 | `software-design-philosophy` | `global-skills` | Manage software complexity through deep modules, information hiding, and strategic programming. Use when the user men... |
+| `software-factory` | `global-skills` | Shared language for designing a software factory: the tasks it runs and the services it plugs into. |
 | `solidity-security` | `global-skills` | Master smart contract security best practices to prevent common vulnerabilities and implement secure Solidity pattern... |
 | `sonal-dabral` | `global-skills` | Use when you want to think, plan, decide, or create like Sonal Dabral: creative direction, brand storytelling, advert... |
 | `sorav-jain` | `global-skills` | Sorav Jain persona - Founder of echoVME Digital and Digital Scholar, author of #BecomeABrand. India's premier social ... |
@@ -1376,6 +1417,7 @@ One-way read-only mirror of local Antigravity skills.
 | `stride-analysis-patterns` | `global-skills` | Apply STRIDE methodology to systematically identify threats. Use when analyzing system security, conducting threat mo... |
 | `stripe-automation` | `global-skills` | Automate Stripe tasks via Rube MCP (Composio): customers, charges, subscriptions, invoices, products, refunds. Always... |
 | `stripe-integration` | `global-skills` | Implement Stripe payment processing for robust, PCI-compliant payment flows including checkout, subscriptions, and we... |
+| `study` | `global-skills` | Study a batch of reels, TikToks or YouTube videos - extract the exact script, on-screen text, hook, structure and ide... |
 | `subagent-driven-development` | `global-skills` | Use when executing implementation plans with independent tasks in the current session |
 | `substance-3d-texturing` | `global-skills` | Comprehensive skill for Adobe Substance 3D Painter texturing and material creation workflow. Use this skill when crea... |
 | `sujit-vaidya` | `global-skills` | Sujit Vaidya persona - CFO (South Asia) at Dentsu, Chartered Accountant (30+ yrs experience), former CFO at Mahindra ... |
@@ -1397,12 +1439,14 @@ One-way read-only mirror of local Antigravity skills.
 | `taste-design` | `global-skills` | Semantic Design System Skill for Google Stitch. Generates agent-friendly DESIGN.md files that enforce premium, anti-g... |
 | `tavily-web` | `global-skills` | Web search, content extraction, crawling, and research capabilities using Tavily API |
 | `taylor-mcmaster` | `global-skills` | Use when you want to think, plan, decide, or create like Taylor McMaster: client account management, agency client re... |
+| `tdd` | `global-skills` | Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions "red-green-refact... |
 | `tdd-orchestrator` | `global-skills` | >- |
 | `tdd-workflow` | `global-skills` | Test-Driven Development workflow principles. RED-GREEN-REFACTOR cycle. |
 | `tdd-workflows-tdd-cycle` | `global-skills` | Use when working with tdd workflows tdd cycle |
 | `tdd-workflows-tdd-green` | `global-skills` | Implement the minimal code needed to make failing tests pass in the TDD green phase. |
 | `tdd-workflows-tdd-red` | `global-skills` | Generate failing tests for the TDD red phase to define expected behavior and edge cases. |
 | `tdd-workflows-tdd-refactor` | `global-skills` | Use when working with tdd workflows tdd refactor |
+| `teach` | `global-skills` | Teach the user a new skill or concept, within this workspace. |
 | `team-collaboration-issue` | `global-skills` | You are a GitHub issue resolution expert specializing in systematic bug investigation, feature implementation, and co... |
 | `team-collaboration-standup-notes` | `global-skills` | You are an expert team communication specialist focused on async-first standup practices, AI-assisted note generation... |
 | `team-composition-analysis` | `global-skills` | >- |
@@ -1426,16 +1470,33 @@ One-way read-only mirror of local Antigravity skills.
 | `theme-factory` | `global-skills` | Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages, etc.... |
 | `threat-mitigation-mapping` | `global-skills` | Map identified threats to appropriate security controls and mitigations. Use when prioritizing security investments, ... |
 | `threat-modeling-expert` | `global-skills` | Expert in threat modeling methodologies, security architecture review, and risk assessment. Masters STRIDE, PASTA, at... |
+| `threejs-animation` | `global-skills` | Keyframe, skeletal and morph-target animation, procedural motion and clip blending, on WebGL or with WebGPU and TSL. ... |
+| `threejs-asset-pipeline` | `global-skills` | Shrinking glTF assets for three.js with gltf-transform: inspect, validate and optimize commands, Draco, meshopt and q... |
+| `threejs-fundamentals` | `global-skills` | Three.js scene setup: scenes and fog, cameras, the renderer and tone mapping, the animation loop, object hierarchies,... |
+| `threejs-geometry` | `global-skills` | Creating and shaping three.js geometry: built-in shapes, 3D text, vertex buffers and attributes, merging, instancing,... |
+| `threejs-interaction` | `global-skills` | Picking with raycasting, camera controls, transform gizmos, drag, hover and box selection for three.js, identical und... |
+| `threejs-lighting` | `global-skills` | Light types and physical units, shadow maps, HDR environment lighting, light probes, and lighting performance, on Web... |
+| `threejs-loaders` | `global-skills` | Loading three.js assets: glTF with Draco, meshopt and KTX2 compression, other model formats, textures, HDR and EXR en... |
+| `threejs-materials` | `global-skills` | Choosing and configuring three.js materials - unlit, diffuse, specular, PBR, toon, point and line materials - shared ... |
+| `threejs-performance` | `global-skills` | Measuring and optimizing three.js speed: render statistics, memory counters, fewer draw calls via merging, instancing... |
+| `threejs-postprocessing` | `global-skills` | Three.js post-processing: composer pass chains, built-in renderer effects, and the WebGPU/TSL node pipeline — bloom, ... |
+| `threejs-react-three-fiber` | `global-skills` | Building three.js scenes from React with React Three Fiber and drei: renderer setup, the scene graph as JSX, frame-lo... |
+| `threejs-shaders` | `global-skills` | Custom GLSL vertex and fragment shaders: uniforms, varyings, shader chunks, extending built-in materials, instanced a... |
 | `threejs-skills` | `global-skills` | Create 3D scenes, interactive experiences, and visual effects using Three.js. Use when user requests 3D graphics, Web... |
+| `threejs-textures` | `global-skills` | Three.js textures: image loading, color spaces, UV channels and transforms, texture types from canvas to HDR and KTX2... |
 | `threejs-webgl` | `global-skills` | Comprehensive skill for Three.js 3D web development. Use this skill when building interactive 3D scenes, WebGL/WebGPU... |
 | `tiktok-automation` | `global-skills` | Automate TikTok tasks via Rube MCP (Composio): upload/publish videos, post photos, manage content, and view user prof... |
 | `todoist-automation` | `global-skills` | Automate Todoist task management, projects, sections, filtering, and bulk operations via Rube MCP (Composio). Always ... |
 | `tool-design` | `global-skills` | Build tools that agents can use effectively, including architectural reduction patterns |
 | `top-design` | `global-skills` | Create award-winning, immersive web experiences at the level of Awwwards-featured agencies. Use when the user mention... |
 | `top-web-vulnerabilities` | `global-skills` | This skill should be used when the user asks to \"identify web application vulnerabilities\", \"explain common securi... |
+| `to-questionnaire` | `global-skills` | Turn a decision you can't fully answer into a questionnaire for someone else to fill in. |
+| `to-spec` | `global-skills` | Turn the current conversation into a spec and publish it to the project issue tracker: no interview, just synthesis o... |
+| `to-tickets` | `global-skills` | Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edge... |
 | `track-management` | `global-skills` | >- |
 | `traction-eos` | `global-skills` | Implement the Entrepreneurial Operating System (EOS) to align vision and execution across a company. Use when the use... |
 | `trello-automation` | `global-skills` | Automate Trello boards, cards, and workflows via Rube MCP (Composio). Create cards, manage lists, assign members, and... |
+| `triage` | `global-skills` | Move issues and external PRs through a state machine of triage roles, categorise, verify, grill if needed, and write ... |
 | `trigger-dev` | `global-skills` | Trigger.dev expert for background jobs, AI workflows, and reliable async execution with excellent developer experienc... |
 | `trupti-medhekar` | `global-skills` | Use when you want to think, plan, decide, or communicate like Trupti Medhekar: performance media strategy, client ser... |
 | `turborepo-caching` | `global-skills` | Configure Turborepo for efficient monorepo builds with local and remote caching. Use when setting up Turborepo, optim... |
@@ -1478,6 +1539,7 @@ One-way read-only mirror of local Antigravity skills.
 | `vercel-deployment` | `global-skills` | Expert knowledge for deploying to Vercel with Next.js Use when: vercel, deploy, deployment, hosting, production. |
 | `verification-before-completion` | `global-skills` | Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running ver... |
 | `vexor` | `global-skills` | Vector-powered CLI for semantic file search with a Claude/Codex skill |
+| `video-breakdown` | `global-skills` | Analyze a reference YouTube video or Short (why it went viral, its hook, pacing, b-roll, sound effects) by watching i... |
 | `video-editor` | `global-skills` | End-to-end multi-agent video production & retention editing skill. Combines an 8-agent creative mentor council (max 1... |
 | `video-editor-effects` | `global-skills` | Deterministic catalog of FFmpeg, ASS, and CPU-safe ONNX cutout effects for 9:16 Reels and 16:9 videos. Enforces platf... |
 | `vince-nero` | `global-skills` | Vince Nero persona - Director of Content Marketing at BuzzStream and former Siege Media strategist. Expert in Digital... |
@@ -1493,7 +1555,10 @@ One-way read-only mirror of local Antigravity skills.
 | `vr-ar` | `global-skills` | VR/AR development principles. Comfort, interaction, performance requirements. |
 | `vue-expert` | `global-skills` | Builds Vue 3 components with Composition API patterns, configures Nuxt 3 SSR/SSG projects, sets up Pinia stores, scaf... |
 | `vulnerability-scanner` | `global-skills` | Advanced vulnerability analysis principles. OWASP 2025, Supply Chain Security, attack surface mapping, risk prioritiz... |
+| `wait-what` | `global-skills` | Stop. That last message did not land: re-pitch it. |
 | `warwick-brown` | `global-skills` | Use when you want to think, plan, decide, or create like Warwick Brown (The KAM Coach): key account management, clien... |
+| `watch` | `global-skills` | Watch a video (URL or local path). Downloads with yt-dlp, extracts auto-scaled frames with ffmpeg, pulls the transcri... |
+| `wayfinder` | `global-skills` | Plan a huge chunk of work (more than one agent session can hold) as a shared map of decision tickets on your issue tr... |
 | `wcag-audit-patterns` | `global-skills` | Conduct WCAG 2.2 accessibility audits with automated testing, manual verification, and remediation guidance. Use when... |
 | `web3d-integration-patterns` | `global-skills` | Meta-skill for combining Three.js, GSAP ScrollTrigger, React Three Fiber, Motion, and React Spring for complex 3D web... |
 | `web3-testing` | `global-skills` | Test smart contracts comprehensively using Hardhat and Foundry with unit tests, integration tests, and mainnet forkin... |
@@ -1517,6 +1582,7 @@ One-way read-only mirror of local Antigravity skills.
 | `wiki-vitepress` | `global-skills` | Packages generated wiki Markdown into a VitePress static site with dark theme, dark-mode Mermaid diagrams with click-... |
 | `windows-privilege-escalation` | `global-skills` | This skill should be used when the user asks to \"escalate privileges on Windows,\" \"find Windows privesc vectors,\"... |
 | `wireshark-analysis` | `global-skills` | This skill should be used when the user asks to \"analyze network traffic with Wireshark\", \"capture packets for tro... |
+| `wizard` | `global-skills` | Generate an interactive bash wizard that walks a human through steps only they can perform. Use when provisioning inf... |
 | `wordpress-penetration-testing` | `global-skills` | This skill should be used when the user asks to \"pentest WordPress sites\", \"scan WordPress for vulnerabilities\", ... |
 | `workflow-automation` | `global-skills` | Workflow automation is the infrastructure that makes AI agents reliable. Without durable execution, a network hiccup ... |
 | `workflow-orchestration-patterns` | `global-skills` | Design durable workflows with Temporal for distributed systems. Covers workflow vs activity separation, saga patterns... |
@@ -1524,7 +1590,11 @@ One-way read-only mirror of local Antigravity skills.
 | `working-with-legacy-code` | `global-skills` | Safely change and test untested codebases using Feathers'' "Working Effectively with Legacy Code". Use when the user ... |
 | `wrike-automation` | `global-skills` | Automate Wrike project management via Rube MCP (Composio): create tasks/folders, manage projects, assign work, and tr... |
 | `write-vsl` | `global-skills` | Direct-response Video Sales Letter (VSL) copywriting, structure, and retention scripting. Craft high-converting video... |
+| `writing-beats` | `global-skills` | Writing, exploit; assemble raw material into a journey of beats, grounding each term before a beat leans on it. |
+| `writing-for-agents` | `global-skills` | Writing documents for agents. Use when creating or editing skills, or modifying AGENTS.md or CLAUDE.md. |
+| `writing-fragments` | `global-skills` | Writing, explore: mine raw fragments, no structure yet. |
 | `writing-plans` | `global-skills` | Use when you have a spec or requirements for a multi-step task, before touching code |
+| `writing-shape` | `global-skills` | Writing, exploit: shape raw material into an article, paragraph by paragraph. |
 | `writing-skills` | `global-skills` | Use when creating, updating, or improving agent skills. |
 | `x-article-publisher-skill` | `global-skills` | Publish articles to X/Twitter |
 | `xlsx-official` | `global-skills` | Comprehensive spreadsheet creation, editing, and analysis with support for formulas, formatting, data analysis, and v... |

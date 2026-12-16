@@ -2145,9 +2145,9 @@
         "relative_path":  "vault/workspace-digital-supremacy/skills/video-editor",
         "description":  "End-to-end multi-agent video production \u0026 retention editing skill. Combines an 8-agent creative mentor council (max 12; Dept 6/7/8) with a local Python + FFmpeg + Whisper + Remotion + optional OpenBMB/VoxCPM2 pipeline to turn Google Drive/local raw footage, B-roll, and optional reference Reels into ready-to-post 9:16 Shorts/Ads and 16:9 YouTube edits.",
         "file_count":  1,
-        "total_bytes":  22180,
-        "sha256":  "1ce151cf1ea7bb990f58ab3293c6a0b3eefcaea2d8faed59cfc82146a7a54c44",
-        "last_modified":  "2026-12-10T18:15:56.2294173Z"
+        "total_bytes":  22647,
+        "sha256":  "63fb29f024c52ffd1ed504846b58d3be4c6426a636c859c415bd42c0b2500df7",
+        "last_modified":  "2026-12-16T11:34:50.5819991Z"
     },
     {
         "name":  "video-editor-effects",
@@ -2157,7 +2157,7 @@
         "file_count":  1,
         "total_bytes":  1992,
         "sha256":  "a7f3131230766785a5c08d23c432172dcb719d480e593cbeb09e86034bac5065",
-        "last_modified":  "2026-12-10T18:15:56.2400615Z"
+        "last_modified":  "2026-12-16T11:34:50.5975896Z"
     },
     {
         "name":  "vince-nero",
@@ -2298,6 +2298,16 @@
         "total_bytes":  1135,
         "sha256":  "e7033fdf236bb76dc7d5f4c825bfd36a0961d66dfdcfbb4cc5d3c7fd31962e93",
         "last_modified":  "2026-11-27T07:26:06.1797869Z"
+    },
+    {
+        "name":  "about-me",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/about-me",
+        "description":  "Interview the creator and write or refresh their \"About Me\" context files (brand/about_me/who_i_am.md, how_you_work.md, voice.md, competitors.md), so every session starts knowing who they are. Use on first setup, when the creator says \"run the about me interview\" or \"update my context\", or when their goals, projects or way of working changed.",
+        "file_count":  1,
+        "total_bytes":  2363,
+        "sha256":  "32983c4b107736d675c06cc1f4fe9917b214e4ec3e31e1efbdca6dd016e3c0a0",
+        "last_modified":  "2026-12-16T11:34:10.2853063Z"
     },
     {
         "name":  "ab-test-setup",
@@ -2710,6 +2720,16 @@
         "last_modified":  "2026-10-22T06:10:22.9938659Z"
     },
     {
+        "name":  "analyse",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/analyse",
+        "description":  "Full research breakdown of one YouTube video saved as its own Canva doc (cover banner, executive summary, timestamped breakdown table, summary table, key takeaways, conclusion), with the doc\u0027s link put in that video\u0027s row of the ideas table. Use when the creator says \"analyse this\", \"analyze this video\", \"break this down\" on a video link (for a chat-only breakdown with no doc, use `video-breakdown`), or asks to analyse a row that\u0027s already in the ideas table. Works with the `research` skill, which builds the table.",
+        "file_count":  1,
+        "total_bytes":  3671,
+        "sha256":  "83a02616a81c9703a7b34feba0a6fbf292bd7203ca642c3b4cabe3fdc2bfab8c",
+        "last_modified":  "2026-12-16T11:34:10.2873063Z"
+    },
+    {
         "name":  "analytics-tracking",
         "origin_id":  "global-skills",
         "relative_path":  "vault/global/skills/analytics-tracking",
@@ -3088,6 +3108,16 @@
         "total_bytes":  6323,
         "sha256":  "a4be303b2981a713d10615ee0e252258a3ffa75f0250d0cbd137144f2f8c050c",
         "last_modified":  "2026-10-22T06:10:23.0761506Z"
+    },
+    {
+        "name":  "ask-matt",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/ask-matt",
+        "description":  "Ask which skill or flow fits your situation. A router over the skills in this repo.",
+        "file_count":  3,
+        "total_bytes":  17166,
+        "sha256":  "39599fabaf8433a058b77b47331b58d7c3cc09aff878335e57aaea59db7252a2",
+        "last_modified":  "2026-12-16T11:34:16.9316322Z"
     },
     {
         "name":  "async-python-patterns",
@@ -4690,6 +4720,16 @@
         "last_modified":  "2026-10-22T06:10:23.2729972Z"
     },
     {
+        "name":  "breakout-detector",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/breakout-detector",
+        "description":  "Find the exact video where a creator broke out (a sudden spike after a flat stretch), then reverse-engineer what changed in topic, hook, format or packaging. Use when the creator finds a smaller channel that grew fast, asks \"when did X blow up\" or \"what made them grow\", or wants to study a channel\u0027s turning point.",
+        "file_count":  1,
+        "total_bytes":  2093,
+        "sha256":  "a62989b6519318dcd50fb37e1c8ed066a47b45d5896e29af5d6c9250ebfdb78c",
+        "last_modified":  "2026-12-16T11:34:10.2883055Z"
+    },
+    {
         "name":  "brent-hodgins",
         "origin_id":  "global-skills",
         "relative_path":  "vault/global/skills/brent-hodgins",
@@ -4768,6 +4808,16 @@
         "total_bytes":  1715,
         "sha256":  "b511dcebf984f303335b6a2ad51248e72751a23f1dba517f81151827df08ea8d",
         "last_modified":  "2026-10-22T06:10:23.2766010Z"
+    },
+    {
+        "name":  "bullseye",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/bullseye",
+        "description":  "Build the creator\u0027s audience bullseye - five rings from their exact niche (center) out to the broadest audience - and set their content mix per week (default 3-2-2). Use when the creator asks who their audience is, how narrow or broad a video idea is, what their content mix should be, or whether an idea is \"too broad\". Needs no data tools.",
+        "file_count":  1,
+        "total_bytes":  1781,
+        "sha256":  "6e81b64e19eb05cd0527cf7638955c621026244d198eba83b7c9f3856535dce7",
+        "last_modified":  "2026-12-16T11:34:10.2893044Z"
     },
     {
         "name":  "burp-suite-testing",
@@ -5040,6 +5090,16 @@
         "last_modified":  "2026-10-22T06:10:23.4099867Z"
     },
     {
+        "name":  "channel-analysis",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/channel-analysis",
+        "description":  "Deep-analyze a whole YouTube channel (your own or a competitor\u0027s) over a date range and produce a visual report of the best topics, hooks, formats and non-obvious patterns, comparing winners against losers. Use when the creator says \"analyze my channel\", \"analyze \u003cchannel\u003e\", \"what\u0027s working for X\", or asks for a recurring channel report.",
+        "file_count":  1,
+        "total_bytes":  2536,
+        "sha256":  "a3b274647029dcf7aa77062d5cf5d62a75e0a1688c75287f6a1cc02f841f81c5",
+        "last_modified":  "2026-12-16T11:34:10.2913065Z"
+    },
+    {
         "name":  "charlie-houpert",
         "origin_id":  "global-skills",
         "relative_path":  "vault/global/skills/charlie-houpert",
@@ -5168,6 +5228,16 @@
         "total_bytes":  84990,
         "sha256":  "f8e2e87f0ee1405864181fb64addc2440110ef99dfeadbe9457b509f04f3780b",
         "last_modified":  "2026-10-22T06:10:23.4220610Z"
+    },
+    {
+        "name":  "claude-handoff",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/claude-handoff",
+        "description":  "Hand the current conversation off to a fresh background agent that picks up the work immediately.",
+        "file_count":  2,
+        "total_bytes":  1588,
+        "sha256":  "24853e92b98dea61e5e6cdfeb929e47f98d61d9ccb21e8bb952f917d29980970",
+        "last_modified":  "2026-12-16T11:34:16.9788135Z"
     },
     {
         "name":  "claude-scientific-skills",
@@ -5310,6 +5380,16 @@
         "last_modified":  "2026-10-22T06:10:23.4598884Z"
     },
     {
+        "name":  "codebase-design",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/codebase-design",
+        "description":  "Shared vocabulary for designing deep modules. Use when the user wants to design or improve a module\u0027s interface, find deepening opportunities, decide where a seam goes, make code more testable or AI-navigable, or when another skill needs the deep-module vocabulary.",
+        "file_count":  4,
+        "total_bytes":  11998,
+        "sha256":  "362b0bec828219d9f4b08ca7c466164e67253bdd817359258e60d2e9c5692a8f",
+        "last_modified":  "2026-12-16T11:34:16.9352220Z"
+    },
+    {
         "name":  "code-documentation-code-explain",
         "origin_id":  "global-skills",
         "relative_path":  "vault/global/skills/code-documentation-code-explain",
@@ -5358,6 +5438,16 @@
         "total_bytes":  10549,
         "sha256":  "a35597a6e904ec025dd9282bcc61f3ca52866b6074aff67ef4ebef66bc96ea2a",
         "last_modified":  "2026-10-22T06:10:23.4432366Z"
+    },
+    {
+        "name":  "code-review",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/code-review",
+        "description":  "Review the changes since a fixed point (commit, branch, tag, or merge-base) along two axes: Standards (does the code follow this repo\u0027s documented coding standards?) and Spec (does the code match what the originating issue/spec asked for?). Runs both reviews in parallel sub-agents and reports them side by side. Use when the user wants to review a branch, a PR, work-in-progress changes, or asks to \\\"review since X\\\".",
+        "file_count":  2,
+        "total_bytes":  6864,
+        "sha256":  "61a0e52362ff3cd4e46493d3f805e1b0fabd824c607ad4b65a5f851ccb1e5c96",
+        "last_modified":  "2026-12-16T11:34:16.9332153Z"
     },
     {
         "name":  "code-review-ai-ai-review",
@@ -6480,6 +6570,16 @@
         "last_modified":  "2026-10-23T00:23:39.7785773Z"
     },
     {
+        "name":  "design-system",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/design-system",
+        "description":  "Grill the creator until they have their own visual system for videos and thumbnails - colors, fonts, text style, captions, sound rules, editing pace and things they never do - then write it to brand/design.md and brand/design.json, which the other skills and tools read. If the creator already made a brand somewhere in the project (another grill-me skill, a style guide), it finds and imports it instead of asking again. Use on first setup, when the creator says \"build my design system\", \"what should my videos look like\", \"pick my colors/fonts\", or when another skill needs brand values and brand/design.md doesn\u0027t exist yet.",
+        "file_count":  1,
+        "total_bytes":  6795,
+        "sha256":  "1674005d605210c9627f10fea41610b539435fb38e1665006d63332f2b57cd2c",
+        "last_modified":  "2026-12-16T11:34:04.7052538Z"
+    },
+    {
         "name":  "design-system-architect",
         "origin_id":  "global-skills",
         "relative_path":  "vault/global/skills/design-system-architect",
@@ -6538,6 +6638,16 @@
         "total_bytes":  18113,
         "sha256":  "682afa8a34f9433e8322c9497bae19a5638c293a0f72aa7ed54a0561225faec7",
         "last_modified":  "2026-11-30T18:51:34.5403433Z"
+    },
+    {
+        "name":  "diagnosing-bugs",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/diagnosing-bugs",
+        "description":  "Diagnosis loop for hard bugs and performance regressions. Use when the user says \"diagnose\"/\"debug this\", or reports something broken/throwing/failing/slow.",
+        "file_count":  3,
+        "total_bytes":  10268,
+        "sha256":  "aa87b0ac245c6d1b203c4678eb34dc101af02291448780c55c5e58ccc1619bd7",
+        "last_modified":  "2026-12-16T11:34:16.9372207Z"
     },
     {
         "name":  "discord-automation",
@@ -6680,6 +6790,16 @@
         "last_modified":  "2026-10-23T00:23:39.7921782Z"
     },
     {
+        "name":  "domain-modeling",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/domain-modeling",
+        "description":  "Build and sharpen a project\u0027s domain model. Use when discussing codebase terminology, writing or editing a GLOSSARY.md, or recording or editing an ADR.",
+        "file_count":  4,
+        "total_bytes":  9200,
+        "sha256":  "e841e46f5e60d4117d2c64dedbdf5c2ac12ea7429258e14791600e29371ac1e9",
+        "last_modified":  "2026-12-16T11:34:16.9412182Z"
+    },
+    {
         "name":  "dotnet-architect",
         "origin_id":  "global-skills",
         "relative_path":  "vault/global/skills/dotnet-architect",
@@ -6780,6 +6900,26 @@
         "last_modified":  "2026-10-22T06:10:23.7932050Z"
     },
     {
+        "name":  "ea",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/ea",
+        "description":  "Your executive assistant: hand it anything, it remembers what it learns, and you never manage its context.",
+        "file_count":  2,
+        "total_bytes":  4798,
+        "sha256":  "6fb8c3488e1df1b5d4a81edaae2b7ddf9eaaad72e8513626fe9d338fa4303d26",
+        "last_modified":  "2026-12-16T11:34:16.9808508Z"
+    },
+    {
+        "name":  "earshot",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/earshot",
+        "description":  "Make sounds with earshot whenever a product, game, page, animation or film needs a sound and no recording is at hand - interface sounds (taps, toggles, hovers, typing, success, error, notifications), everyday foley for games, 3D and video (footsteps, doors, drawers, switches, keys, cloth, glass, water, metal, swings, punches, explosions, animals, kitchen and street sounds), ambience beds (fire, sea, rain, wind, crickets, a cafe, a street), game sounds (coins, fanfares, 8-bit), drums, motion-design effects and a few short music loops, one at a time (earshot make) or as one family (earshot make --set / make_set), and build what the catalogue lacks from recorded parts named in words, heard and tuned by earshot\u0027s ears (earshot build, recipes). Listen with earshot whenever you must judge, choose, trim, verify or compare sound you cannot hear - picking a sound effect, music or ambience from candidates, finding the cleanest moment in a recording, checking whether audio reads as a real recording or as code-synthesized, reviewing a soundtrack or a video\u0027s audio (what happens when, sync to picture, loudness, mix), A/B-ing a mix change, searching a recipe by listening (earshot forge), or giving a code-made film its sound effects from the shipped bank (earshot sfx / kit). Use it before telling anyone how audio sounds.",
+        "file_count":  1,
+        "total_bytes":  47768,
+        "sha256":  "41425a9986200073533d31d16bfdf1c5221151c0440db4fc2d049158ea09117b",
+        "last_modified":  "2026-12-16T11:33:04.2032093Z"
+    },
+    {
         "name":  "eddie-shleyner",
         "origin_id":  "global-skills",
         "relative_path":  "vault/global/skills/eddie-shleyner",
@@ -6788,6 +6928,16 @@
         "total_bytes":  7893,
         "sha256":  "7d2bdfdac987bd9746c90a23836ced934d370b5773e4390ed6ad824f71732fae",
         "last_modified":  "2026-12-01T04:27:44.4820860Z"
+    },
+    {
+        "name":  "edit",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/edit",
+        "description":  "Edit a long YouTube video (or a reel) in code from the creator\u0027s voiceover - word screens, website and app screens with markers, b-roll, GIFs and memes, versus cards, bars, gauges, flows, node diagrams, maps, re-created chats and terminals - in their own design system, rendered with HyperFrames. Use when the creator says \"edit this video\", \"make the edit\", \"build the video\", or drops a voiceover and assets for a new video.",
+        "file_count":  1,
+        "total_bytes":  8035,
+        "sha256":  "8aab8a291f63a41aa1ce96eab3211f410c2187fcaab824cb0c320ac46f7c2ee8",
+        "last_modified":  "2026-12-16T11:34:04.7062565Z"
     },
     {
         "name":  "elena-verna",
@@ -7730,6 +7880,16 @@
         "last_modified":  "2026-10-22T06:10:23.9078426Z"
     },
     {
+        "name":  "git-guardrails-claude-code",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/git-guardrails-claude-code",
+        "description":  "Set up Claude Code hooks to block dangerous git commands (push, reset --hard, clean, branch -D, etc.) before they execute. Use when user wants to prevent destructive git operations, add git safety hooks, or block git push/reset in Claude Code.",
+        "file_count":  3,
+        "total_bytes":  3055,
+        "sha256":  "12d335b84bcf984b213b527014262233f27ffa1eb807db466832ff711b96f41f",
+        "last_modified":  "2026-12-16T11:34:17.0009932Z"
+    },
+    {
         "name":  "github-actions-templates",
         "origin_id":  "global-skills",
         "relative_path":  "vault/global/skills/github-actions-templates",
@@ -8030,6 +8190,36 @@
         "last_modified":  "2026-11-27T07:26:06.1645841Z"
     },
     {
+        "name":  "grilling",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/grilling",
+        "description":  "Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any \u0027grill\u0027 trigger phrases.",
+        "file_count":  2,
+        "total_bytes":  2067,
+        "sha256":  "707f369a30a7325c6d5ea5f2fa9248914ccb8e84ef9006702b6ef676304cabdd",
+        "last_modified":  "2026-12-16T11:34:17.0089927Z"
+    },
+    {
+        "name":  "grill-me",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/grill-me",
+        "description":  "A relentless interview to sharpen a plan or design.",
+        "file_count":  2,
+        "total_bytes":  306,
+        "sha256":  "19e660207b447acf6ee0d600471c02e549c7aca8fb3ab38fdc2c7056aa442fc8",
+        "last_modified":  "2026-12-16T11:34:17.0069919Z"
+    },
+    {
+        "name":  "grill-with-docs",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/grill-with-docs",
+        "description":  "A relentless interview to sharpen a plan or design, which also creates docs (ADR\u0027s and glossary) as we go.",
+        "file_count":  2,
+        "total_bytes":  404,
+        "sha256":  "abc0fa7948db18b5fb0e1cc1c522ac5ff47d874e2da1e5df60619d79be11f38b",
+        "last_modified":  "2026-12-16T11:34:16.9432224Z"
+    },
+    {
         "name":  "grow-app",
         "origin_id":  "global-skills",
         "relative_path":  "vault/global/skills/grow-app",
@@ -8068,6 +8258,16 @@
         "total_bytes":  170035,
         "sha256":  "742c2f429db02e6f160455a15b58e698aae0d71fa507d7200f3baff80ff21431",
         "last_modified":  "2026-10-23T00:23:33.2018487Z"
+    },
+    {
+        "name":  "handoff",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/handoff",
+        "description":  "Compact the current conversation into a handoff document for another agent to pick up.",
+        "file_count":  2,
+        "total_bytes":  1300,
+        "sha256":  "950279d4f91df5f3be301a51aab223158972bcceae4b92f48e6e47a9d9d606e9",
+        "last_modified":  "2026-12-16T11:34:17.0109886Z"
     },
     {
         "name":  "harini-muralidharan",
@@ -8340,6 +8540,16 @@
         "last_modified":  "2026-10-23T00:23:39.8472448Z"
     },
     {
+        "name":  "hook-machine",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/hook-machine",
+        "description":  "Build and use a data-backed hook rubric - extract real hooks from winning videos (your channel or a competitor\u0027s), turn their patterns into 15-20 rules, then write new hooks for a topic or grade the creator\u0027s own hook and offer better versions. Use when the creator asks for hooks, an opening line, \"is this hook good\", or \"make my intro stronger\".",
+        "file_count":  1,
+        "total_bytes":  2594,
+        "sha256":  "888aa26b1cee3c0324b1de3809b51ecb85cd9c58beeb44a7a8137c720c054ee9",
+        "last_modified":  "2026-12-16T11:34:10.2923073Z"
+    },
+    {
         "name":  "hosted-agents-v2-py",
         "origin_id":  "global-skills",
         "relative_path":  "vault/global/skills/hosted-agents-v2-py",
@@ -8510,6 +8720,26 @@
         "last_modified":  "2026-10-22T06:10:24.1430577Z"
     },
     {
+        "name":  "implement",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/implement",
+        "description":  "Implement a piece of work based on a spec or set of tickets.",
+        "file_count":  2,
+        "total_bytes":  860,
+        "sha256":  "c82bd001ae43afd63231a22b760e8ae904c7bf8363750555b5d64186ae38b4f2",
+        "last_modified":  "2026-12-16T11:34:16.9452220Z"
+    },
+    {
+        "name":  "implement-spec",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/implement-spec",
+        "description":  "Implement the result of /to-spec and /to-tickets in code.",
+        "file_count":  2,
+        "total_bytes":  3200,
+        "sha256":  "767125174bdabbb5805369d64c9edb21f356926460fb5170b85473971cc4195a",
+        "last_modified":  "2026-12-16T11:34:16.9442172Z"
+    },
+    {
         "name":  "improve-app",
         "origin_id":  "global-skills",
         "relative_path":  "vault/global/skills/improve-app",
@@ -8528,6 +8758,16 @@
         "total_bytes":  25317,
         "sha256":  "6c8f6fb3ab01dd54ff1ff9bf23665cbc2d1e6a1d6493e38f80d1e39d7fd39654",
         "last_modified":  "2026-10-23T00:23:39.8717615Z"
+    },
+    {
+        "name":  "improve-codebase-architecture",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/improve-codebase-architecture",
+        "description":  "Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick.",
+        "file_count":  3,
+        "total_bytes":  12977,
+        "sha256":  "26d0c1f9e2c932b2cadbce3ac51a9a70f0846327c766034326740af636843ffa",
+        "last_modified":  "2026-12-16T11:34:16.9487295Z"
     },
     {
         "name":  "improve-code-quality",
@@ -9780,6 +10020,16 @@
         "last_modified":  "2026-10-22T06:10:24.3625251Z"
     },
     {
+        "name":  "loop-me",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/loop-me",
+        "description":  "Grill me about specs for the workflows I want to build, within this workspace.",
+        "file_count":  2,
+        "total_bytes":  2699,
+        "sha256":  "38ac316635d244abfdc1526edec49596f9284b36595f5a212fc5983894b6094a",
+        "last_modified":  "2026-12-16T11:34:16.9818174Z"
+    },
+    {
         "name":  "lottie-animations",
         "origin_id":  "global-skills",
         "relative_path":  "vault/global/skills/lottie-animations",
@@ -10188,6 +10438,16 @@
         "total_bytes":  8560,
         "sha256":  "e30a151f3d4237b69b8ed79276848331fc41fd4f522161f826692dc4d72f325b",
         "last_modified":  "2026-12-01T06:01:29.4615960Z"
+    },
+    {
+        "name":  "migrate-to-shoehorn",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/migrate-to-shoehorn",
+        "description":  "Migrate test files from `as` type assertions to @total-typescript/shoehorn. Use when user mentions shoehorn, wants to replace `as` in tests, or needs partial test data.",
+        "file_count":  2,
+        "total_bytes":  3026,
+        "sha256":  "200c11163ecd56d908ec431154e4b452cd6afeb3de91e5b54434f543f0822201",
+        "last_modified":  "2026-12-16T11:34:17.0029911Z"
     },
     {
         "name":  "mihir-koltharkar",
@@ -10920,6 +11180,16 @@
         "last_modified":  "2026-10-22T06:10:25.3981644Z"
     },
     {
+        "name":  "outlier-pulse",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/outlier-pulse",
+        "description":  "Give the creator a daily ranked list of competitor videos that are beating their channel\u0027s average (outliers), so they never have to scroll for research. Use when the creator asks \"what\u0027s working in my niche\", \"outlier pulse\", \"what did competitors post\", or wants a daily or weekly research feed.",
+        "file_count":  1,
+        "total_bytes":  1924,
+        "sha256":  "648ce955847192d17f975fd4b4224d9ae3aff96992b2914169dc2304181055bf",
+        "last_modified":  "2026-12-16T11:34:10.2943082Z"
+    },
+    {
         "name":  "outlook-automation",
         "origin_id":  "global-skills",
         "relative_path":  "vault/global/skills/outlook-automation",
@@ -11090,6 +11360,16 @@
         "last_modified":  "2026-10-22T06:10:25.4279980Z"
     },
     {
+        "name":  "perfect-docs",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/perfect-docs",
+        "description":  "The target state for a library\u0027s documentation site: quick starts, Learn, Guides and Reference, one home per fact, concepts taught in learning-graph order, every code example checked against the source, every export covered, rigorous cross-links, redirects for every moved URL. Use when writing, restructuring or auditing a docs site, deciding where a piece of documentation belongs, or adding a check that keeps docs true to the code.",
+        "file_count":  8,
+        "total_bytes":  13392,
+        "sha256":  "ecbfea19719c783a249d801d756557dde0654ad1fc92df4d4d0bb1e9b0d70211",
+        "last_modified":  "2026-12-16T11:34:16.9838113Z"
+    },
+    {
         "name":  "performance",
         "origin_id":  "global-skills",
         "relative_path":  "vault/global/skills/web-quality-performance",
@@ -11258,6 +11538,16 @@
         "total_bytes":  12517,
         "sha256":  "c43ed9d906eff232736635a2199650b8e681e9b3bcc8c0372ffdad7cd429ddb7",
         "last_modified":  "2026-10-22T06:10:25.4368836Z"
+    },
+    {
+        "name":  "pixelfx",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/pixelfx",
+        "description":  "Make pixel art effects and sprite animations in code with the pixelfx library, which has 244 ready-made ones, acted out by a character who winds up, freezes on contact and recovers (fire, explosions, water, ice, lightning, sci-fi, melee, impacts, projectiles, spawn and death, arcane, holy, shadow, status, nature, weather, UI, pickups, transitions, critters) to drop into a game, recolor, export as sprite sheets or remix, plus a draft, render, look, refine loop that makes new ones look hand-animated. Use when someone wants pixel art VFX, sprite animations or sprite sheets, game juice, a specific effect (\"a frost nova for my mage\", \"a coin pickup sparkle\"), wants to use or export a pixelfx effect in Godot, Unity, Phaser or a canvas game, or wants their pixel effects to look better.",
+        "file_count":  1,
+        "total_bytes":  12279,
+        "sha256":  "73afb532e4a56101fa476b6be7eeff312aedae5bd8616c6db1501babed65bab6",
+        "last_modified":  "2026-12-16T11:32:42.4379919Z"
     },
     {
         "name":  "pixijs-2d",
@@ -11438,6 +11728,16 @@
         "total_bytes":  1256541,
         "sha256":  "21290d7005cc2551d2c7117a828d49ca79ceadf2c2a4c7e8a32d7e8654dfca6f",
         "last_modified":  "2026-10-22T06:10:25.4930220Z"
+    },
+    {
+        "name":  "pr",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/pr",
+        "description":  "Use when writing a PR body.",
+        "file_count":  3,
+        "total_bytes":  5042,
+        "sha256":  "57658baca2e50e9cf98fdb6b74a51f2afd34b71019d516f7c5d45a51a28354b0",
+        "last_modified":  "2026-12-16T11:34:16.9520393Z"
     },
     {
         "name":  "pragmatic-programmer",
@@ -11648,6 +11948,16 @@
         "total_bytes":  14379,
         "sha256":  "6721916926159f855fb229d7973b85b6e79e1624beb6193dba83f723275923ff",
         "last_modified":  "2026-10-22T06:10:25.5817869Z"
+    },
+    {
+        "name":  "prototype",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/prototype",
+        "description":  "Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, or explore what a UI should look like.",
+        "file_count":  4,
+        "total_bytes":  15860,
+        "sha256":  "46f6d37d50fc65dfc59f30723d8b4128895c009d0b8cce337af8b44d288c99d0",
+        "last_modified":  "2026-12-16T11:34:16.9543055Z"
     },
     {
         "name":  "psychoshayar",
@@ -11960,6 +12270,26 @@
         "last_modified":  "2026-10-22T06:10:25.6541891Z"
     },
     {
+        "name":  "real-sound",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/real-sound",
+        "description":  "Build premium, realistic soundtracks for code-made videos and animations from real licensed recordings - launch films, product and feature videos, UI walkthroughs, logo stings, explainers, trailers and animated shorts made with Remotion, HyperFrames, three.js, GSAP or any renderer. Use this whenever a video or animation needs sound design, SFX, foley, ambience, music, a soundtrack, a score, UI click / whoosh / riser / impact / logo-sting sounds, or a music edit to picture; whenever a synthesized or \"random\" sounding soundtrack must be replaced with real recordings; or when the user asks to source, license, credit, mix, master, critique or mux audio for a film. It covers cue lists from the picture, sourcing from Freesound / Mixkit / composer libraries with licence checks, a music edit at bar lines, a JSON sound design rendered by a deterministic mixer, measured QA (clicks, masking, harshness, sync, loudness) plus earshot listening, a multi-agent critique, mastering, credits and the mux.",
+        "file_count":  33,
+        "total_bytes":  328340,
+        "sha256":  "4810cd9a42676d927ca3cee29933bdbf2ddb92976e869fa439f38531bbc59a0e",
+        "last_modified":  "2026-12-16T11:33:04.2052055Z"
+    },
+    {
+        "name":  "rea-video",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/rea-video",
+        "description":  "逆向拆解一条视频是怎么做出来的——逐镜头判断实拍 / 影视片段 / AI 生成 / 3D 渲染 / 2D 动画 / 定格动画 / 代码模板渲染 / 录屏截图 / 静态图推拉 / 静帧，以及实拍是否经过 AI 加工（换脸、对口型、风格化），标出后期叠加层（逐句字幕时间轴、花字、标题、贴纸 / GIF / 表情包、画中画）和用户真实素材，拆解人声、背景音乐、音效（卡在哪个画面事件上）与剪辑节奏，并给出可执行的复刻方案（可用 capsule-cinema、ChatCut 等复刻）；也能抓魔术揭秘、反转、高潮、穿帮等特殊时刻，出逐帧图解和慢放。当用户给出参考视频、问\"这条视频怎么做的 / 是不是 AI / 用了什么素材 / 怎么复刻 / 想二创或做一条同款 / 魔术怎么变的 / 抓高光\"时使用。Use when the user shares a reference video and asks how it was made, whether it is AI, what footage it uses, how to remake it, or how a magic trick works; reply in the user\u0027s language.",
+        "file_count":  15,
+        "total_bytes":  95965,
+        "sha256":  "dd6e4228b065b463202580b2f96090241b48a2a219408d1e69dfb6d4d8a27c9d",
+        "last_modified":  "2026-12-16T11:33:41.9651164Z"
+    },
+    {
         "name":  "receiving-code-review",
         "origin_id":  "global-skills",
         "relative_path":  "vault/global/skills/receiving-code-review",
@@ -12100,6 +12430,16 @@
         "last_modified":  "2026-10-22T06:10:25.6954415Z"
     },
     {
+        "name":  "research",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/research",
+        "description":  "Investigate a question against high-trust primary sources and capture the findings as a Markdown file in the repo. Use when the user wants a topic researched, docs or API facts gathered, or reading legwork delegated to a background agent.",
+        "file_count":  2,
+        "total_bytes":  941,
+        "sha256":  "4422d07f1375712f0ecfadc05e6210bad2880f1d36eab32f62760eed344f935a",
+        "last_modified":  "2026-12-16T11:34:16.9565649Z"
+    },
+    {
         "name":  "research-engineer",
         "origin_id":  "global-skills",
         "relative_path":  "vault/global/skills/research-engineer",
@@ -12108,6 +12448,16 @@
         "total_bytes":  6740,
         "sha256":  "c76161dc926338b6470885723b206cf23137e01146ab8b91309df56715b05086",
         "last_modified":  "2026-10-22T06:10:25.6981710Z"
+    },
+    {
+        "name":  "retro",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/retro",
+        "description":  "Conduct a retrospective on a coding session.",
+        "file_count":  2,
+        "total_bytes":  4574,
+        "sha256":  "76679a00d4682ecca0519ea478a29f7246555f7ac7852baeaa2a9c7379c52baa",
+        "last_modified":  "2026-12-16T11:34:16.9588033Z"
     },
     {
         "name":  "reverse-engineer",
@@ -12460,6 +12810,16 @@
         "last_modified":  "2026-12-01T09:03:36.3666022Z"
     },
     {
+        "name":  "scaffold-exercises",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/scaffold-exercises",
+        "description":  "Create exercise directory structures with sections, problems, solutions, and explainers that pass linting. Use when user wants to scaffold exercises, create exercise stubs, or set up a new course section.",
+        "file_count":  2,
+        "total_bytes":  3806,
+        "sha256":  "de28db7a0954db55c11ba1e3cc0fd4c037bf0f5cb8313cb292e319bcce47f424",
+        "last_modified":  "2026-12-16T11:34:17.0049928Z"
+    },
+    {
         "name":  "scala-pro",
         "origin_id":  "global-skills",
         "relative_path":  "vault/global/skills/scala-pro",
@@ -12518,6 +12878,26 @@
         "total_bytes":  13180,
         "sha256":  "4d686ac21de3ec9a51a3e6d286f5869d7af243e6dc1bdf1de8310f1a94e1bd30",
         "last_modified":  "2026-10-22T06:10:25.7263675Z"
+    },
+    {
+        "name":  "script",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/script",
+        "description":  "Write, rewrite or punch up a YouTube or reel script so it sounds like the creator (human, honest, engaging) and follows the patterns that make videos hold attention. Use whenever the creator asks to write a script, brainstorm a video, fix \"boring\" or \"AI-sounding\" lines, merge drafts, or plan a series of videos that must not contradict each other.",
+        "file_count":  1,
+        "total_bytes":  3774,
+        "sha256":  "2c2a9fe5a09af762db02f29603701e4448851c7b805c7e30fed674d27859cfc2",
+        "last_modified":  "2026-12-16T11:34:10.2963053Z"
+    },
+    {
+        "name":  "script-and-audio",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/script-and-audio",
+        "description":  "Write or tighten a YouTube script so it edits cleanly in code (short beats, clear turns, concrete examples, line-to-visual plan) and prepare/cut the voiceover audio (transcribe, catch Whisper skipped spans, tighten pauses, check WPM and loudness). Use before `edit` when starting from a topic, a rough draft, or a raw voiceover.",
+        "file_count":  1,
+        "total_bytes":  4641,
+        "sha256":  "1fd03da315a46e058bd5cb194ee9958382b90107ef14d3b1ab583f15276b931f",
+        "last_modified":  "2026-12-16T11:34:04.7072526Z"
     },
     {
         "name":  "scroll-experience",
@@ -12870,6 +13250,26 @@
         "last_modified":  "2026-11-26T07:17:07.7659891Z"
     },
     {
+        "name":  "setup-matt-pocock-skills",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/setup-matt-pocock-skills",
+        "description":  "Configure this repo for the engineering skills: set up its issue tracker, triage label vocabulary, and domain doc layout. Run once before first use of the other engineering skills.",
+        "file_count":  7,
+        "total_bytes":  22213,
+        "sha256":  "50041ff7029c7deafe3b8edc72d6473653085a405db0b90a19bb3624d60dcc23",
+        "last_modified":  "2026-12-16T11:34:16.9608143Z"
+    },
+    {
+        "name":  "setup-ts-deep-modules",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/setup-ts-deep-modules",
+        "description":  "Wire dependency-cruiser into a TypeScript repo so each package is a deep module, with implementation hidden in subfolders and reachable only through its entry-point files. User-invoked.",
+        "file_count":  3,
+        "total_bytes":  11843,
+        "sha256":  "1be915b4f80c120cff0ebcdd1ba45177d0d144e4fddcc284b2c87d3c79b78eda",
+        "last_modified":  "2026-12-16T11:34:16.9888183Z"
+    },
+    {
         "name":  "shadcn",
         "origin_id":  "global-skills",
         "relative_path":  "vault/global/skills/shadcn-kit",
@@ -13168,6 +13568,16 @@
         "total_bytes":  100259,
         "sha256":  "e00312e0404f8e1c51f90225191661977a275565a5c3edbf10bb0feeb0e5d02c",
         "last_modified":  "2026-10-23T00:23:40.0951891Z"
+    },
+    {
+        "name":  "software-factory",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/software-factory",
+        "description":  "Shared language for designing a software factory: the tasks it runs and the services it plugs into.",
+        "file_count":  6,
+        "total_bytes":  43228,
+        "sha256":  "73d14e8c425a0b513a034f8a0e4497f33a9314e93c517530324f94dd4038a4dd",
+        "last_modified":  "2026-12-16T11:34:16.9929930Z"
     },
     {
         "name":  "solidity-security",
@@ -13530,6 +13940,16 @@
         "last_modified":  "2026-10-22T06:10:25.9074335Z"
     },
     {
+        "name":  "study",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/study",
+        "description":  "Study a batch of reels, TikToks or YouTube videos - extract the exact script, on-screen text, hook, structure and idea, find what worked, and save lessons. Use when the creator pastes links and says \"check these\", \"learn from these\", or \"extract the ideas/scripts\". Works in Claude Code, Codex and Antigravity/Gemini.",
+        "file_count":  1,
+        "total_bytes":  2306,
+        "sha256":  "8395d678bbafc9a057bc6434c1c7ed2b380a41abf7f22893608c9372b2850030",
+        "last_modified":  "2026-12-16T11:34:10.2978141Z"
+    },
+    {
         "name":  "subagent-driven-development",
         "origin_id":  "global-skills",
         "relative_path":  "vault/global/skills/subagent-driven-development",
@@ -13740,6 +14160,16 @@
         "last_modified":  "2026-11-30T18:41:33.7770487Z"
     },
     {
+        "name":  "tdd",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/tdd",
+        "description":  "Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions \"red-green-refactor\", or wants integration tests.",
+        "file_count":  4,
+        "total_bytes":  7886,
+        "sha256":  "95afe65b17ea9408373b76eafc4a00a7ad0262e272605e05f45e5e7a30e51cc5",
+        "last_modified":  "2026-12-16T11:34:16.9658405Z"
+    },
+    {
         "name":  "tdd-orchestrator",
         "origin_id":  "global-skills",
         "relative_path":  "vault/global/skills/tdd-orchestrator",
@@ -13798,6 +14228,16 @@
         "total_bytes":  6226,
         "sha256":  "1d00a71cdf89038a478e4876b15c230f69f0aa25671527b13cbed8e8704d71f0",
         "last_modified":  "2026-10-22T06:10:25.9395575Z"
+    },
+    {
+        "name":  "teach",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/teach",
+        "description":  "Teach the user a new skill or concept, within this workspace.",
+        "file_count":  5,
+        "total_bytes":  16290,
+        "sha256":  "ad3f812b33140704b7d9d209c0e583fea8c75bc779d8157ec3930bb1cb50ba07",
+        "last_modified":  "2026-12-16T11:34:17.0149932Z"
     },
     {
         "name":  "team-collaboration-issue",
@@ -14030,6 +14470,126 @@
         "last_modified":  "2026-10-22T06:10:25.9818877Z"
     },
     {
+        "name":  "threejs-animation",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/threejs-animation",
+        "description":  "Keyframe, skeletal and morph-target animation, procedural motion and clip blending, on WebGL or with WebGPU and TSL. Use when animating objects, playing glTF animations, posing bones, driving morph targets, or mixing and crossfading clips.",
+        "file_count":  1,
+        "total_bytes":  21867,
+        "sha256":  "0817b21856f0cba2e8ff50799638fab556d12483aaf7f1e8c41395f51c558b74",
+        "last_modified":  "2026-12-16T11:33:58.9170737Z"
+    },
+    {
+        "name":  "threejs-asset-pipeline",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/threejs-asset-pipeline",
+        "description":  "Shrinking glTF assets for three.js with gltf-transform: inspect, validate and optimize commands, Draco, meshopt and quantization, KTX2, WebP and AVIF textures, the loader setup each output needs, and gltfjsx for React. Use when compressing, optimizing or validating 3D models before loading them.",
+        "file_count":  1,
+        "total_bytes":  18252,
+        "sha256":  "8051bc065735ab7174a7fee9f90dbe87789ca94003c581e008bb95fc8ebb36bb",
+        "last_modified":  "2026-12-16T11:33:58.9190764Z"
+    },
+    {
+        "name":  "threejs-fundamentals",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/threejs-fundamentals",
+        "description":  "Three.js scene setup: scenes and fog, cameras, the renderer and tone mapping, the animation loop, object hierarchies, transforms, core math and cleanup, on WebGL or with WebGPU and TSL. Use when creating a scene from scratch, configuring a camera or renderer, handling resize, or arranging objects.",
+        "file_count":  1,
+        "total_bytes":  24093,
+        "sha256":  "359cd8df712c206885c289ebc0468a2f792e70a601c4bd6edf34634cb928a677",
+        "last_modified":  "2026-12-16T11:33:58.9210758Z"
+    },
+    {
+        "name":  "threejs-geometry",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/threejs-geometry",
+        "description":  "Creating and shaping three.js geometry: built-in shapes, 3D text, vertex buffers and attributes, merging, instancing, batching, point clouds and lines, on WebGL or with WebGPU and TSL. Use when building 3D shapes or text, custom vertex data, custom meshes, instanced meshes, or point clouds.",
+        "file_count":  1,
+        "total_bytes":  25872,
+        "sha256":  "ab48fbd393b2d058996ff7b162031567b1c909c4222b570c1b28cb0e92d4408f",
+        "last_modified":  "2026-12-16T11:33:58.9230756Z"
+    },
+    {
+        "name":  "threejs-interaction",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/threejs-interaction",
+        "description":  "Picking with raycasting, camera controls, transform gizmos, drag, hover and box selection for three.js, identical under WebGL and WebGPU. Use when handling mouse, touch or keyboard input, detecting clicks on 3D objects, adding camera controls, or making scene objects interactive.",
+        "file_count":  1,
+        "total_bytes":  22813,
+        "sha256":  "046ca68d775563bcb249536eebf9f6c2ffe1555eaf68bc411e8e10405356fc67",
+        "last_modified":  "2026-12-16T11:33:58.9240741Z"
+    },
+    {
+        "name":  "threejs-lighting",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/threejs-lighting",
+        "description":  "Light types and physical units, shadow maps, HDR environment lighting, light probes, and lighting performance, on WebGL or with WebGPU and TSL. Use when adding or tuning lights, fixing shadow acne, setting up image-based lighting, or dimming an environment map.",
+        "file_count":  1,
+        "total_bytes":  23950,
+        "sha256":  "e99170edcabb348afa70b265d9e45ec74139796d1a382e1b0e7d99b437a260d0",
+        "last_modified":  "2026-12-16T11:33:58.9250736Z"
+    },
+    {
+        "name":  "threejs-loaders",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/threejs-loaders",
+        "description":  "Loading three.js assets: glTF with Draco, meshopt and KTX2 compression, other model formats, textures, HDR and EXR environments, progress, caching, cloning and disposal. Use when loading 3D models, textures or environment maps, or managing loading progress, on WebGL or with WebGPU and TSL.",
+        "file_count":  1,
+        "total_bytes":  22665,
+        "sha256":  "ef7c1052b8df94bce13b37b11684d822a034b76923d841e4fc7edcae14d67931",
+        "last_modified":  "2026-12-16T11:33:58.9277491Z"
+    },
+    {
+        "name":  "threejs-materials",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/threejs-materials",
+        "description":  "Choosing and configuring three.js materials - unlit, diffuse, specular, PBR, toon, point and line materials - shared properties like blending and stencil, environment response, and the WebGPU node-material and TSL equivalents. Use when styling meshes or tuning material behavior.",
+        "file_count":  1,
+        "total_bytes":  27222,
+        "sha256":  "a31247ecc76f623b1ec70397b73d2f91294c388d4428f9f4c189429490e4332c",
+        "last_modified":  "2026-12-16T11:33:58.9297480Z"
+    },
+    {
+        "name":  "threejs-performance",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/threejs-performance",
+        "description":  "Measuring and optimizing three.js speed: render statistics, memory counters, fewer draw calls via merging, instancing, batching and LOD, fill rate, shadows, CPU work per frame, shader stalls and GPU compute for particles, WebGL or WebGPU with TSL. Use when a scene is slow, janks or exceeds memory.",
+        "file_count":  1,
+        "total_bytes":  25706,
+        "sha256":  "1c0391670ab072dd6f7ac864d853709b156e356d1872c0efea7022509b201526",
+        "last_modified":  "2026-12-16T11:33:58.9307477Z"
+    },
+    {
+        "name":  "threejs-postprocessing",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/threejs-postprocessing",
+        "description":  "Three.js post-processing: composer pass chains, built-in renderer effects, and the WebGPU/TSL node pipeline — bloom, depth of field, ambient occlusion, custom screen effects. Use when adding visual effects, color grading, blur, glow, or screen-space shaders, on WebGL or with WebGPU and TSL.",
+        "file_count":  1,
+        "total_bytes":  27594,
+        "sha256":  "678a42498ace36833526e433b07ad040d5b13172e5822afcec31731b1b618849",
+        "last_modified":  "2026-12-16T11:33:58.9344124Z"
+    },
+    {
+        "name":  "threejs-react-three-fiber",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/threejs-react-three-fiber",
+        "description":  "Building three.js scenes from React with React Three Fiber and drei: renderer setup, the scene graph as JSX, frame-loop, state and loading hooks, pointer events, and adaptive performance, on WebGL or with WebGPU and TSL. Use when writing React components that render three.js.",
+        "file_count":  1,
+        "total_bytes":  30490,
+        "sha256":  "ec7c6a41e691ac9ba93723932c575b1ab8c38f05c44355b44968a1439f360cf7",
+        "last_modified":  "2026-12-16T11:33:58.9364170Z"
+    },
+    {
+        "name":  "threejs-shaders",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/threejs-shaders",
+        "description":  "Custom GLSL vertex and fragment shaders: uniforms, varyings, shader chunks, extending built-in materials, instanced attributes, plus the same effects as node materials with TSL on WebGPU. Use when writing a shader, a custom material or effect, moving vertices in a shader, or porting GLSL to TSL.",
+        "file_count":  1,
+        "total_bytes":  27000,
+        "sha256":  "5570cf7bcdeddda74d841f26b5229256ffe452424fb2013aa41a983573af4438",
+        "last_modified":  "2026-12-16T11:33:58.9384162Z"
+    },
+    {
         "name":  "threejs-skills",
         "origin_id":  "global-skills",
         "relative_path":  "vault/global/skills/threejs-skills",
@@ -14038,6 +14598,16 @@
         "total_bytes":  17668,
         "sha256":  "037e04ae91dd59fa4796a00c02fa5567cf466b101a7d427ab2679bf270980f07",
         "last_modified":  "2026-10-22T06:10:25.9830298Z"
+    },
+    {
+        "name":  "threejs-textures",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/threejs-textures",
+        "description":  "Three.js textures: image loading, color spaces, UV channels and transforms, texture types from canvas to HDR and KTX2, render targets, texture memory. Use when working with images on materials, UV coordinates, cubemaps, render targets or texture optimization; on WebGL or with WebGPU and TSL.",
+        "file_count":  1,
+        "total_bytes":  23089,
+        "sha256":  "c0f83cb6ab05a454e5f1a9a6d247b1f936c62a69dc94b32a25814fcab44e43f6",
+        "last_modified":  "2026-12-16T11:33:58.9394147Z"
     },
     {
         "name":  "threejs-webgl",
@@ -14100,6 +14670,36 @@
         "last_modified":  "2026-10-22T06:10:25.9885719Z"
     },
     {
+        "name":  "to-questionnaire",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/to-questionnaire",
+        "description":  "Turn a decision you can\u0027t fully answer into a questionnaire for someone else to fill in.",
+        "file_count":  2,
+        "total_bytes":  3129,
+        "sha256":  "77825120815c21400f82e2794faf342d1d1a4ab1493be3fe061857885d26b768",
+        "last_modified":  "2026-12-16T11:34:17.0159928Z"
+    },
+    {
+        "name":  "to-spec",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/to-spec",
+        "description":  "Turn the current conversation into a spec and publish it to the project issue tracker: no interview, just synthesis of what you\u0027ve already discussed.",
+        "file_count":  2,
+        "total_bytes":  3258,
+        "sha256":  "c73a2250beac0479e384f5466e834bb54ce6e30b7f8705e9999ba840d9d59b36",
+        "last_modified":  "2026-12-16T11:34:16.9678174Z"
+    },
+    {
+        "name":  "to-tickets",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/to-tickets",
+        "description":  "Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edges, published to the configured tracker (edges as text in one file per ticket locally, or native blocking links on a real tracker).",
+        "file_count":  2,
+        "total_bytes":  6031,
+        "sha256":  "63661ca42b9a20bb6f922f01bb96693e0c24670db0ce32f8278fa4c52a01658c",
+        "last_modified":  "2026-12-16T11:34:16.9698176Z"
+    },
+    {
         "name":  "track-management",
         "origin_id":  "global-skills",
         "relative_path":  "vault/global/skills/track-management",
@@ -14128,6 +14728,16 @@
         "total_bytes":  8030,
         "sha256":  "b29528554afcfb5f3c84c1b82109801bbc7db1c7e68d9ecfc8cce98e9edcee1f",
         "last_modified":  "2026-10-22T06:10:25.9929493Z"
+    },
+    {
+        "name":  "triage",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/triage",
+        "description":  "Move issues and external PRs through a state machine of triage roles, categorise, verify, grill if needed, and write agent-ready briefs.",
+        "file_count":  4,
+        "total_bytes":  19731,
+        "sha256":  "797f4371a4cea1b564ecfdc7a603089acf3c023454e47ccb0b3307c62de279f8",
+        "last_modified":  "2026-12-16T11:34:16.9728172Z"
     },
     {
         "name":  "trigger-dev",
@@ -14550,14 +15160,24 @@
         "last_modified":  "2026-10-22T06:10:26.0700392Z"
     },
     {
+        "name":  "video-breakdown",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/video-breakdown",
+        "description":  "Analyze a reference YouTube video or Short (why it went viral, its hook, pacing, b-roll, sound effects) by watching it fully, not just the transcript, then turn the lessons into the creator\u0027s own rules. Use when the creator pastes YouTube/TikTok/Instagram links and asks why they worked, what to learn, or how a video was edited.",
+        "file_count":  1,
+        "total_bytes":  2717,
+        "sha256":  "1137ace56c223b4dfb4b88b416a451135cf06c49c89f176f99231e0047f6c171",
+        "last_modified":  "2026-12-16T11:34:10.2988241Z"
+    },
+    {
         "name":  "video-editor",
         "origin_id":  "global-skills",
         "relative_path":  "vault/global/skills/video-editor",
         "description":  "End-to-end multi-agent video production \u0026 retention editing skill. Combines an 8-agent creative mentor council (max 12; Dept 6/7/8) with a local Python + FFmpeg + Whisper + Remotion + optional OpenBMB/VoxCPM2 pipeline to turn Google Drive/local raw footage, B-roll, and optional reference Reels into ready-to-post 9:16 Shorts/Ads and 16:9 YouTube edits.",
         "file_count":  1,
-        "total_bytes":  22180,
-        "sha256":  "1ce151cf1ea7bb990f58ab3293c6a0b3eefcaea2d8faed59cfc82146a7a54c44",
-        "last_modified":  "2026-12-10T18:15:56.2379031Z"
+        "total_bytes":  22647,
+        "sha256":  "63fb29f024c52ffd1ed504846b58d3be4c6426a636c859c415bd42c0b2500df7",
+        "last_modified":  "2026-12-16T11:34:50.5859988Z"
     },
     {
         "name":  "video-editor-effects",
@@ -14567,7 +15187,7 @@
         "file_count":  1,
         "total_bytes":  1992,
         "sha256":  "a7f3131230766785a5c08d23c432172dcb719d480e593cbeb09e86034bac5065",
-        "last_modified":  "2026-12-10T18:15:56.2461180Z"
+        "last_modified":  "2026-12-16T11:34:50.6011067Z"
     },
     {
         "name":  "vince-nero",
@@ -14700,6 +15320,16 @@
         "last_modified":  "2026-10-22T06:10:26.0885978Z"
     },
     {
+        "name":  "wait-what",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/wait-what",
+        "description":  "Stop. That last message did not land: re-pitch it.",
+        "file_count":  2,
+        "total_bytes":  566,
+        "sha256":  "95393f96e730b20dabc6b425515cb6292d34bd9a91859a03c2c821e24d321112",
+        "last_modified":  "2026-12-16T11:34:17.0179916Z"
+    },
+    {
         "name":  "warwick-brown",
         "origin_id":  "global-skills",
         "relative_path":  "vault/global/skills/warwick-brown",
@@ -14708,6 +15338,26 @@
         "total_bytes":  18864,
         "sha256":  "67ae82d0f05cd94710adb5d47ee396bc825a631a976fc1785f0a4f771ca59b79",
         "last_modified":  "2026-11-30T18:41:17.9671991Z"
+    },
+    {
+        "name":  "watch",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/watch",
+        "description":  "Watch a video (URL or local path). Downloads with yt-dlp, extracts auto-scaled frames with ffmpeg, pulls the transcript from captions (or local WhisperX / cloud Whisper fallback), and hands the result to the agent so it can answer questions about what\u0027s in the video. With a Gemini API key, Google\u0027s agentic video model watches the full video instead.",
+        "file_count":  14,
+        "total_bytes":  143141,
+        "sha256":  "be9e1b870bc7c2794c34ae7d277956c7d2b471d120916153d78ee1e870c5feca",
+        "last_modified":  "2026-12-16T11:33:48.8494834Z"
+    },
+    {
+        "name":  "wayfinder",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/wayfinder",
+        "description":  "Plan a huge chunk of work (more than one agent session can hold) as a shared map of decision tickets on your issue tracker, and resolve them one at a time until the way to the destination is clear.",
+        "file_count":  2,
+        "total_bytes":  12546,
+        "sha256":  "6ab6350ac235cdd66143a85c1ce8c698ef88ecd95810f632281101dbb121a580",
+        "last_modified":  "2026-12-16T11:34:16.9738188Z"
     },
     {
         "name":  "wcag-audit-patterns",
@@ -14940,6 +15590,16 @@
         "last_modified":  "2026-10-22T06:10:26.1240591Z"
     },
     {
+        "name":  "wizard",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/wizard",
+        "description":  "Generate an interactive bash wizard that walks a human through steps only they can perform. Use when provisioning infrastructure, setting up credentials or CI secrets, walking an unfamiliar third-party dashboard, or running a one-off migration or cutover. Don\u0027t invoke this for steps the agent can perform itself.",
+        "file_count":  3,
+        "total_bytes":  14047,
+        "sha256":  "dbefb750eae07d9f8b05ab1084f6acfdda2752df2a6b577c46a505e2bc790164",
+        "last_modified":  "2026-12-16T11:34:16.9758155Z"
+    },
+    {
         "name":  "wordpress-penetration-testing",
         "origin_id":  "global-skills",
         "relative_path":  "vault/global/skills/wordpress-penetration-testing",
@@ -15010,6 +15670,36 @@
         "last_modified":  "2026-11-02T08:27:34.7964886Z"
     },
     {
+        "name":  "writing-beats",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/writing-beats",
+        "description":  "Writing, exploit; assemble raw material into a journey of beats, grounding each term before a beat leans on it.",
+        "file_count":  2,
+        "total_bytes":  5069,
+        "sha256":  "b23f7851987dab7828c83d42df98090ccebff586b64908ce6a5e772440214621",
+        "last_modified":  "2026-12-16T11:34:16.9949926Z"
+    },
+    {
+        "name":  "writing-for-agents",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/writing-for-agents",
+        "description":  "Writing documents for agents. Use when creating or editing skills, or modifying AGENTS.md or CLAUDE.md.",
+        "file_count":  3,
+        "total_bytes":  13723,
+        "sha256":  "1c0c4ebf2d221917591144f0ced4fe46dae13301cb3d6d93fc88ecf0dda6aed2",
+        "last_modified":  "2026-12-16T11:34:17.0199882Z"
+    },
+    {
+        "name":  "writing-fragments",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/writing-fragments",
+        "description":  "Writing, explore: mine raw fragments, no structure yet.",
+        "file_count":  2,
+        "total_bytes":  3782,
+        "sha256":  "3be6ffe9386ddd6de8b320c331295953995792fd65d0972aa2a28524ead73e90",
+        "last_modified":  "2026-12-16T11:34:16.9959917Z"
+    },
+    {
         "name":  "writing-plans",
         "origin_id":  "global-skills",
         "relative_path":  "vault/global/skills/writing-plans",
@@ -15018,6 +15708,16 @@
         "total_bytes":  3522,
         "sha256":  "6427fe9aafc17bf7611126b514ce2497cd2cd57918fcba08b48cedbda43ecd6a",
         "last_modified":  "2026-10-22T06:10:26.1329111Z"
+    },
+    {
+        "name":  "writing-shape",
+        "origin_id":  "global-skills",
+        "relative_path":  "vault/global/skills/writing-shape",
+        "description":  "Writing, exploit: shape raw material into an article, paragraph by paragraph.",
+        "file_count":  2,
+        "total_bytes":  6150,
+        "sha256":  "c13cbc364fbceefce654d9a4b0331113ff47efe90ce2523c2de23ecef63fefbd",
+        "last_modified":  "2026-12-16T11:34:16.9979923Z"
     },
     {
         "name":  "writing-skills",

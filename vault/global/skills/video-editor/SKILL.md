@@ -141,10 +141,11 @@ python -m tools.video_editor.cli ingest --project my-edit --format format_1_shor
    - Visually inspect every generated `stock_*_sheet.jpg` via `read_file` before placing clips into `EditBlueprint.brolls`.
 
 ### Phase 4: Beat Sheet, Brand Kit, Creative Rules & Pre-Render Edit Review
-1. **Brand Kit, Taste Memory & Reference Targets**:
+1. **Brand Kit, `design.md`, Quantitative Style Bible & Taste Memory**:
    - Configure `01_input/brand_kit/brand.json` (overriding `design_system.json` palette/fonts cleanly using OFL fonts in `.video_editor_storage/fonts/`, and optional `disclaimer_text`/`disclaimer_enabled` — never invent legal disclaimers).
-   - Read `.video_editor_storage/global_library/lessons.md`, `golden_examples/`, and `tools/video_editor/design_system.json` (2 fonts max, `0.25s/0.20s` spring easing, `max_animated_elements <= 2`, 16:9 & 9:16 safe zones) before planning.
-   - Run `python -m tools.video_editor.cli plan --project my-edit` (or `analyze --srt` / `--language mr` for regional/Hinglish speech) to scaffold `03_blueprint/beat_sheet.md` and `02_index/timeline_words.txt`, and `plan --review` to write `03_blueprint/targets.json` from `01_input/reference/` (`00_reference/` fallback).
+   - Read `.video_editor_storage/global_library/lessons.md`, `golden_examples/`, and `tools/video_editor/design_system.json` (60-30-10 palette, 2 fonts max, `0.25s/0.20s` spring/cubic easing, `max_animated_elements <= 2`, 16:9 & 9:16 safe zones) before planning.
+   - Run `python -m tools.video_editor.cli plan --project my-edit` (or `analyze --srt` / `--language mr` for regional/Hinglish speech) to scaffold `03_blueprint/beat_sheet.md` and `02_index/timeline_words.txt`, and `plan --review` to write `03_blueprint/targets.json`, **`03_blueprint/design.md`**, and **`03_blueprint/style_bible.md` / `.json`** (VPM mode `snappy`/`balanced`/`unhurried`, `~15 words/scene` budget, `0.25–0.50s` pre-reveal silence-drop rules, and negative rules).
+   - When building standalone motion-graphic / 3D scenes, leverage the installed Antigravity companion skills (`hyperframes`, `motion-design-skill`, `earshot`, `pixelfx`, `rea-video`, `watch`, `threejs-skills`, `ytb-edit-kit`, `ytb-research-skills`, `grill-me`).
    - **Never build `edit_blueprint.json` from available assets alone**: fill `beat_sheet.md` from what each sentence *means* (`hook`/`claim`/`proof`/`transition`/`CTA`) and pick rich treatments (`talking_head`, `punch_in`, `split_top_graphic`, `split_left`/`split_right`, `pip_top_*`, `parallax_25d`, `screen_zoom`, `motion_card`, `full_graphic`) with an explicit `Why` and spoken `anchor_phrase`.
 2. **Hard Density, Captions, Transitions, AI Gate, Audio & Polish Rules**:
    - **Hook & Hold**: Motion + text within `1.0s` (unless `creative_rationale` overrides); never go >`3–5s` (Reels) or >`6–10s` (YouTube) without a visual change; fullscreen graphics capped at `<= 2.8s` (`<=20%` near-black area).
