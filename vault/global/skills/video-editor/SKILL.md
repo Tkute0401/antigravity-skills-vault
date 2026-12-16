@@ -165,12 +165,14 @@ python -m tools.video_editor.cli ingest --project my-edit --format format_1_shor
    - Fix any pacing/density/cooldown/template/beat-sheet warnings before running `render` (enforce with `render --strict --client-delivery`).
 
 ### Phase 5 & 6: Automated Creative Review (`review`), Spot Frames & Rubric QA
-1. Approve the **15s hook** first (`--hook-only`), then render the full HD master & run `review`:
+1. Approve the **15s hook** (`--hook-only`) or a fast **720p review draft** (`--draft-720p`) first, then render the full HD master & run `review`:
    ```powershell
    python -m tools.video_editor.cli render --project my-edit --hook-only
+   python -m tools.video_editor.cli render --project my-edit --draft-720p
    python -m tools.video_editor.cli render --project my-edit --strict --client-delivery
    python -m tools.video_editor.cli review --project my-edit
    ```
+   - **In-Camera `"Editor, ..."` Cues & Dual-Ending Branching**: Spoken cues like `"Editor, zoom in on me"` are auto-extracted to `02_index/editor_cues.json` during `plan`. For short-form distribution, export a clean ending for Instagram Reels/TikTok (paired with Trial Reels hook testing, `~80 words / 30s`, `1.1x–1.2x` VO pacing, and spoken-audio SEO instead of hashtag stuffing) and a full-video pointer ending for YouTube Shorts.
    - `review` extracts 10–16 decision-point frames into `05_research/review_frames/`, runs deterministic scripted checks (`safe_zones`, `contrast`, `text_face_overlap`, `caption_occlusion`, `caption_fragmentation` writing `CAPTION_FRAGMENTS.csv` & `caption_short_events_sheet.jpg`, `graphic_title_overlap`, `flash_white_recovery`, `motion`, `transition_variety`, `ghost_all_transitions`, `card_spacing`, `caption_density`, `loudness`), executes up to 3 sequential router vision reviewers (`<=2` frames/req, JSON-only with retry-once -> `NOT REVIEWED`), and writes `04_output/REVIEW.md` (`SCRIPTED PASS` + separate vision status).
    - Enforces `verify_project_sources()`, `write_license_ledger()` (`04_output/LICENSE_LEDGER.csv`), `--client-delivery` UNKNOWN-license blocking, `audit_overlay_safety()`, `PRE_SPOKEN_VISUAL` blocking, `_probe_has_audio()` + `SILENT_RENDER_AUDIO` guard, `visual_qa.py`, `final_preview_dense_grid.jpg`, and `extract_spot_frames()`.
    - Log every rejected edit by category (`broll_relevance`, `pacing`, `typography`, `audio`, `framing`) via `log_qa_failure()` into `global_library/failure_log.jsonl`.

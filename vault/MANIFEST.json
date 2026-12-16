@@ -2145,9 +2145,9 @@
         "relative_path":  "vault/workspace-digital-supremacy/skills/video-editor",
         "description":  "End-to-end multi-agent video production \u0026 retention editing skill. Combines an 8-agent creative mentor council (max 12; Dept 6/7/8) with a local Python + FFmpeg + Whisper + Remotion + optional OpenBMB/VoxCPM2 pipeline to turn Google Drive/local raw footage, B-roll, and optional reference Reels into ready-to-post 9:16 Shorts/Ads and 16:9 YouTube edits.",
         "file_count":  1,
-        "total_bytes":  22647,
-        "sha256":  "63fb29f024c52ffd1ed504846b58d3be4c6426a636c859c415bd42c0b2500df7",
-        "last_modified":  "2026-12-16T11:34:50.5819991Z"
+        "total_bytes":  23206,
+        "sha256":  "d2867b9d83052a7341de0dcb9dafce38cbc49f3685bd66c293f0078b219de60c",
+        "last_modified":  "2026-12-16T12:05:43.3162364Z"
     },
     {
         "name":  "video-editor-effects",
@@ -2157,7 +2157,7 @@
         "file_count":  1,
         "total_bytes":  1992,
         "sha256":  "a7f3131230766785a5c08d23c432172dcb719d480e593cbeb09e86034bac5065",
-        "last_modified":  "2026-12-16T11:34:50.5975896Z"
+        "last_modified":  "2026-12-16T12:05:43.3282399Z"
     },
     {
         "name":  "vince-nero",
@@ -15175,9 +15175,9 @@
         "relative_path":  "vault/global/skills/video-editor",
         "description":  "End-to-end multi-agent video production \u0026 retention editing skill. Combines an 8-agent creative mentor council (max 12; Dept 6/7/8) with a local Python + FFmpeg + Whisper + Remotion + optional OpenBMB/VoxCPM2 pipeline to turn Google Drive/local raw footage, B-roll, and optional reference Reels into ready-to-post 9:16 Shorts/Ads and 16:9 YouTube edits.",
         "file_count":  1,
-        "total_bytes":  22647,
-        "sha256":  "63fb29f024c52ffd1ed504846b58d3be4c6426a636c859c415bd42c0b2500df7",
-        "last_modified":  "2026-12-16T11:34:50.5859988Z"
+        "total_bytes":  23206,
+        "sha256":  "d2867b9d83052a7341de0dcb9dafce38cbc49f3685bd66c293f0078b219de60c",
+        "last_modified":  "2026-12-16T12:05:43.3242386Z"
     },
     {
         "name":  "video-editor-effects",
@@ -15187,7 +15187,7 @@
         "file_count":  1,
         "total_bytes":  1992,
         "sha256":  "a7f3131230766785a5c08d23c432172dcb719d480e593cbeb09e86034bac5065",
-        "last_modified":  "2026-12-16T11:34:50.6011067Z"
+        "last_modified":  "2026-12-16T12:05:43.3352382Z"
     },
     {
         "name":  "vince-nero",
