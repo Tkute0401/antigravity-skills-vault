@@ -96,6 +96,7 @@ python -m tools.video_editor.cli ingest --project my-edit --format format_1_shor
    ```
 2. **Mandatory Motion + Visual Review**:
    - Inspect `02_index/motion_profile.json`, `02_index/audio_beats.json`, `02_index/transcript.json`, and `02_index/manifest.json` (`motion_score`, `clean_windows`, `has_burned_captions`, `face_center_x/y`, `license_tier`).
+   - **Speaker-vs-Director Take Audit & Roman-Hinglish Purity**: Never select raw cuts from Whisper text alone; run RMS dBFS take separation (`filter_director_takes`) to exclude quiet off-camera director prompts (`>6 dB` below median lav-mic speech), preserve complete closing CTAs, and transliterate stray Devanagari tokens out of Hinglish captions.
    - **Watch moving footage & B-roll directly**: Read `02_index/proxies/*_watch.mp4` (and `02_index/sheets/*_sheet.jpg`) via `read_file` so the AI evaluates actual motion, camera shakes, text overlays, and visual continuity before selecting cuts or B-roll windows.
    - Always pick B-roll `source_start` inside `clean_windows` so title slates, blank frames, or frozen openers are never visible.
    - Inspect `00_reference/` motion telemetry & watch proxies strictly for pacing cadence, shot duration (`avg_cut_interval_sec`), layer density, and transition style.
@@ -133,6 +134,7 @@ python -m tools.video_editor.cli ingest --project my-edit --format format_1_shor
      python -m tools.video_editor.cli stock --project my-edit --kind all --query "brain MRI scan" --screenshot-url "https://ai.meta.com/blog/tribe-v2-brain-predictive-foundation-model/" --quote-card "@ai_research|TRIBE v2 predicts brain responses across video, audio & text.|Meta FAIR"
      ```
    - **Dynamic Opening 0–3s & No "Basic Stock" Clichés**: Avoid lingering on a blank A-cam frame or bare single still in `0–3s`. Layer **`hook_collage_opener`** (word-synced kinetic hook + staggered corner UI cutouts + live badge) or fast motion B-rolls with optional `texture_overlay` (`Vintage Flicker.mov` / `Retro Melt.mov`), and keep `captions_on_broll_only=true` whenever raw footage has burned-in captions.
+   - **Transparent Brand Logo & Smooth-Motion Split-Top B-Roll**: Key white/solid client logo backgrounds to transparent RGBA (`01_input/brand_kit/logo.png`) for subtle upper-left placement (`eof_action=repeat` — never `-loop 1` PNGs). Convert landscape client renders into smooth-motion `1080x1920` `split_top_graphic` clips (padded to `y=300` for `y=ih*0.16` crop) instead of tiny PiP cards, and reject unrelated abstract icons (e.g., lightning bolts).
    - **Zero-Key Documentary Footage via Wikimedia Commons (BetterSheets method) + Optional Pexels/Pixabay**:
      `cli.py stock` queries `commons.wikimedia.org/w/api.php` (400k+ real documentary/NASA/timelapse/historical videos `>=1280px` under Public Domain / CC0 / CC BY, auto-converting `.webm`/`.ogv` to `.mp4` and logging credits to `02_index/attributions.txt`), plus Pexels/Pixabay if keys are set in `.env`:
      ```powershell

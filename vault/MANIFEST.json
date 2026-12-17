@@ -2145,9 +2145,9 @@
         "relative_path":  "vault/workspace-digital-supremacy/skills/video-editor",
         "description":  "End-to-end multi-agent video production \u0026 retention editing skill. Combines an 8-agent creative mentor council (max 12; Dept 6/7/8) with a local Python + FFmpeg + Whisper + Remotion + optional OpenBMB/VoxCPM2 pipeline to turn Google Drive/local raw footage, B-roll, and optional reference Reels into ready-to-post 9:16 Shorts/Ads and 16:9 YouTube edits.",
         "file_count":  1,
-        "total_bytes":  25017,
-        "sha256":  "a2d0a321ab5261d6162ccc58b375fdd8ac2a2367b2ffe336ad025d2c8af2e4ab",
-        "last_modified":  "2026-12-16T13:14:24.6069529Z"
+        "total_bytes":  25825,
+        "sha256":  "b16a2fd334873ca9505a900cdbdaccbefae4ecea211f82cafd8aec678486a001",
+        "last_modified":  "2026-12-17T15:06:52.3283074Z"
     },
     {
         "name":  "video-editor-effects",

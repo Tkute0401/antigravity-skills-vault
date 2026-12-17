@@ -31,3 +31,4 @@
 | `shrenik-gandhi` | `digital-supremacy`: `e5bba783`; `global-skills`: `adc0723c` |
 | `tejinder-gill` | `digital-supremacy`: `bebaac75`; `global-skills`: `e13751b6` |
 | `umar-tazkeer` | `digital-supremacy`: `e8a9149b`; `global-skills`: `da85d657` |
+| `video-editor` | `digital-supremacy`: `b16a2fd3`; `global-skills`: `a2d0a321` |

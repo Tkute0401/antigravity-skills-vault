@@ -8,7 +8,7 @@ One-way read-only mirror of local Antigravity skills.
 
 - **Total skill entries:** 1585
 - **Unique skill names:** 1362
-- **Cross-origin differing duplicates:** 29
+- **Cross-origin differing duplicates:** 30
 
 | Origin ID | Skill Count |
 | :--- | ---: |
