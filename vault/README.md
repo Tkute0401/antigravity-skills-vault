@@ -6,9 +6,9 @@ One-way read-only mirror of local Antigravity skills.
 
 ## Counts by Origin
 
-- **Total skill entries:** 1585
-- **Unique skill names:** 1362
-- **Cross-origin differing duplicates:** 30
+- **Total skill entries:** 1601
+- **Unique skill names:** 1377
+- **Cross-origin differing duplicates:** 31
 
 | Origin ID | Skill Count |
 | :--- | ---: |
@@ -16,7 +16,7 @@ One-way read-only mirror of local Antigravity skills.
 | `digital-supremacy` | 223 |
 | `digital-supremacy-agent` | 0 |
 | `digital-supremacy-agents` | 0 |
-| `global-plugins` | 0 |
+| `global-plugins` | 16 |
 | `global-skills` | 1362 |
 
 ## Skills Index
@@ -246,6 +246,22 @@ One-way read-only mirror of local Antigravity skills.
 | `warwick-brown` | `digital-supremacy` | Use when you want to think, plan, decide, or create like Warwick Brown (The KAM Coach): key account management, clien... |
 | `wes-bos` | `digital-supremacy` | Wes Bos persona - Full-stack JS/TS/React educator (JavaScript30, Beginner JavaScript, Advanced React) & Syntax.fm pod... |
 | `zoe-scaman` | `digital-supremacy` | Use when you want to think, plan, decide, or create like Zoe Scaman: AI-era brand strategy, fandom ecosystems, cultur... |
+| `a11y-debugging` | `global-plugins` | Uses Chrome DevTools MCP for accessibility (a11y) debugging and auditing based on web.dev guidelines. Use when testin... |
+| `android-cli` | `global-plugins` | Provides instructions for installing and using the `android` CLI. The `android` command-line tool is a critical tool ... |
+| `android-device-hub` | `global-plugins` | Instructions for working with the Android Device Hub sidecar, which lists, starts, stops, creates and removes Android... |
+| `chrome-devtools` | `global-plugins` | Uses Chrome DevTools via MCP for efficient debugging, troubleshooting and browser automation. Use when debugging web ... |
+| `compose-preview` | `global-plugins` | Instructions for the Android Compose Preview sidecar, which renders Jetpack Compose @Preview functions with `android ... |
+| `cookie-debugging` | `global-plugins` | Uses Chrome DevTools MCP for inspecting, debugging, and testing cookies, session state, authentication issues, and co... |
+| `debug-optimize-lcp` | `global-plugins` | Guides debugging and optimizing Largest Contentful Paint (LCP) using Chrome DevTools MCP tools. Use this skill whenev... |
+| `gemini-api-cli` | `global-plugins` | Call the Gemini API from the shell with gemini-api. Use for media generation (images, TTS, music, video), file and Yo... |
+| `gemini-api-dev` | `global-plugins` | Use this skill when writing code that calls the Gemini API for text generation, multi-turn chat, multimodal understan... |
+| `gemini-embeddings-rag` | `global-plugins` | Use this skill when building retrieval-augmented generation (RAG) with the Gemini API: generating and searching embed... |
+| `gemini-live-api-dev` | `global-plugins` | Use this skill when building real-time, bidirectional audio/video streaming applications with Gemini Live 1 (gemini-l... |
+| `genie-4-live-world` | `global-plugins` | Use this skill when building real-time interactive world generation and simulation apps with Genie 4 (models/genie-4)... |
+| `google-maps-platform` | `global-plugins` | A collection of skills for architecting and implementing production-ready code using Google Maps Platform APIs and SD... |
+| `inspect-in-devtools` | `global-plugins` | Use this skill to connect to the Chrome DevTools UI for interactive debugging, UI/UX review, Q&A, showing elements/ne... |
+| `memory-leak-debugging` | `global-plugins` | Diagnoses and resolves memory leaks in JavaScript/Node.js applications. Use when a user reports high memory usage, OO... |
+| `troubleshooting` | `global-plugins` | Uses Chrome DevTools MCP and documentation to troubleshoot connection and target issues. Trigger this skill when list... |
 | `2d-games` | `global-skills` | 2D game development principles. Sprites, tilemaps, physics, camera. |
 | `37signals-way` | `global-skills` | Build lean, opinionated products using the 37signals philosophy from "Getting Real", "Rework", and "Shape Up". Use wh... |
 | `3d-games` | `global-skills` | 3D game development principles. Rendering, shaders, physics, cameras. |
